@@ -4,8 +4,10 @@
     python src/import_treks.py             preview: lists every change, writes nothing
     python src/import_treks.py --apply N   writes, only if there are still exactly N changes
 
-- Live treks are matched by uid. They keep their uuid, slug and status, and a blank in the file never
-  replaces a live value.
+- Live treks are matched by uid. They keep their uuid, slug, status and every detail already filled in,
+  so edits made on the site survive. The file only fills blanks. To replace a live value, add it to
+  CORRECTIONS below.
+- The offer links and the lowest price always follow the files.
 - New treks are added as drafts, which the site hides.
 - Another name for a trek (a uid in src/trek_matches.json) is archived.
 - Nothing is deleted, and it is safe to run again.
@@ -22,14 +24,23 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ("title", "description", "location", "elevation", "duration", "distance", "difficulty", "type", "tags",
           "bestTimeToTarget", "itinerary")
-# Live itineraries known to be wrong: cleared even though the file has none to put in their place
-WRONG_ITINERARY = {"baraadsar-lake-trek"}
+# {uid: fields} where the live value is wrong and the file's value must replace it, even with a blank.
+# Remove an entry once it has been imported, or it will undo later edits made on the site.
+CORRECTIONS = {"dodital-darwa-pass-trek": {"elevation"}}
 # Collections that point at a trek through mountain_id
 ACTIVITY = ("bookmarks", "reviews", "community_photos", "bookings")
 
 
-def plan(treks, matches, live):
-    """Compare the file with the live treks. Return (new treks, {live uid: fields to set}, uids to archive)."""
+def lowest_price(offers):
+    """The cheapest price in paise including GST, or 0. Offers without a price or not running do not count."""
+    # The API rounds the same way (Offer.TotalMinor)
+    return min(((o["price"]["amount_minor"] * (100 + (o["price"]["gst_pct"] or 0)) + 50) // 100
+                for o in offers if o["price"] and o["running"] is not False), default=0)
+
+
+def plan(treks, offers, matches, live):
+    """Compare the files with the live treks. Return (new treks, {live uid: fields to set}, uids to archive)."""
+    offers = {o["_id"]: o for o in offers}
     by_uid = {}
     for doc in live:
         if doc.get("uid"):  # trails sent in by guides have none
@@ -40,12 +51,14 @@ def plan(treks, matches, live):
     new, updates = [], {}
     for trek in treks:
         doc = by_uid.get(trek["uid"])
+        price = {"cost_minor_units": lowest_price(offers[i] for i in trek["offers"]), "currency": "INR"}
         if doc is None:
-            new.append(trek)
+            new.append({**trek, **price})
             continue
-        change = {f: trek[f] for f in FIELDS if trek[f] and trek[f] != doc.get(f)}
-        if trek["uid"] in WRONG_ITINERARY and not trek["itinerary"] and doc.get("itinerary"):
-            change["itinerary"] = None
+        change = {f: trek[f] for f in FIELDS if trek[f] and not doc.get(f)}
+        change |= {f: trek[f] for f in CORRECTIONS.get(trek["uid"], ()) if trek[f] != doc.get(f)}
+        if price["cost_minor_units"] != (doc.get("cost_minor_units") or 0):
+            change |= price
         if trek["offers"] != (doc.get("offers") or []):
             change["offers"] = trek["offers"]
         if change:
@@ -77,7 +90,7 @@ def main(db, expected):
     live = list(mountains.find())
     if not live:
         sys.exit(f"{db.name}.mountains_data is empty. Is DB_NAME right?")
-    new, updates, archive = plan(treks, matches, live)
+    new, updates, archive = plan(treks, offers, matches, live)
     live = {doc.get("uid"): doc for doc in live}
     stored = {o["_id"]: o for o in db["trek_offers"].find()}
     offers = [o for o in offers if o != stored.get(o["_id"])]
