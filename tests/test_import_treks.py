@@ -1,0 +1,65 @@
+"""Run with: python -m unittest discover tests"""
+import sys
+import unittest
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+import import_treks
+from import_treks import FIELDS, lowest_price, new_document, plan
+
+
+def trek(uid, **extra):
+    return {**dict.fromkeys(FIELDS), "uid": uid, "title": uid, "offers": [], **extra}
+
+
+def offer(_id, rupees, running=None):
+    return {"_id": _id, "running": running, "price": rupees and {"amount_minor": rupees * 100, "gst_pct": 5}}
+
+
+class Plan(unittest.TestCase):
+    def setUp(self):
+        self.addCleanup(setattr, import_treks, "CORRECTIONS", import_treks.CORRECTIONS)
+        import_treks.CORRECTIONS = {"wrong": {"itinerary", "elevation"}}
+
+    def test_fills_blanks_and_keeps_site_edits(self):
+        live = [
+            {"uid": "a", "title": "a", "distance": 0, "description": "edited on the site", "uuid": "1", "status": "active"},
+            {"uid": "same", "title": "same", "uuid": "2", "status": "active"},
+            {"uid": "copy-of-a", "title": "A", "uuid": "3", "status": "active"},
+            {"uid": "old-copy", "title": "A", "uuid": "4", "status": "archived"},
+            {"uid": "wrong", "title": "wrong", "itinerary": {"stops": [1]}, "elevation": 1, "uuid": "5"},
+            {"uid": "closed", "title": "closed", "offers": ["x:c"], "cost_minor_units": 500, "uuid": "6"},
+            {"uid": "", "title": "guide trail"}, {"title": "guide trail"},
+        ]
+        new, updates, archive = plan(
+            [trek("a", distance=40, description="file text", offers=["x:a", "y:a"]), trek("same"),
+             trek("wrong", elevation=2), trek("closed", offers=["x:c"]), trek("b")],
+            [offer("x:a", 1000), offer("y:a", 900), offer("x:c", 100, running=False)],
+            {"copy-of-a": "a", "old-copy": "a", "provider-slug": "a"}, live)
+        self.assertEqual([t["uid"] for t in new], ["b"])
+        self.assertEqual(updates, {
+            "a": {"distance": 40, "offers": ["x:a", "y:a"], "cost_minor_units": 94500, "currency": "INR"},
+            "wrong": {"itinerary": None, "elevation": 2},
+            "closed": {"cost_minor_units": 0, "currency": "INR"},  # an old price does not stay behind
+        })
+        self.assertEqual(archive, ["copy-of-a"])
+
+    def test_stops_on_a_repeated_uid(self):
+        with self.assertRaises(ValueError):
+            plan([], [], {}, [{"uid": "a"}, {"uid": "a"}])
+
+    def test_lowest_price(self):
+        self.assertEqual(lowest_price([]), 0)
+        self.assertEqual(lowest_price([offer("a", None), offer("b", 10, running=False)]), 0)
+        self.assertEqual(lowest_price([offer("a", 13250), offer("b", 14450, running=True)]), 1391250)
+        self.assertEqual(lowest_price([{"running": None, "price": {"amount_minor": 1010, "gst_pct": 5}}]), 1061)
+
+    def test_new_treks_are_drafts(self):
+        doc = new_document(trek("b", title="Mt. Deo Tibba (Peak)"), datetime(2026, 1, 1))
+        self.assertEqual(doc["status"], "draft")
+        self.assertEqual(doc["slug"], f"mt-deo-tibba-peak-{doc['uuid'][:6]}")
+
+
+if __name__ == "__main__":
+    unittest.main()
