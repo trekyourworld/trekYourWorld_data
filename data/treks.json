@@ -8568,7 +8568,9 @@
                     }
                 ]
             },
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "offers": [
                 "indiahikes:ranthan-kharak-trek",
                 "trek-the-himalayas:ranthan-kharak-trek"
@@ -12247,7 +12249,9 @@
             "location": "Ladakh",
             "distance": 61,
             "tags": [],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "January",
                 "February"
@@ -12261,7 +12265,7 @@
         {
             "uid": "basic-kayaking-course-rishikesh",
             "title": "Basic kayaking Course",
-            "description": "",
+            "description": "A four-day introduction to white-water kayaking on the Ganga at Rishikesh. It starts with basic strokes and safety, moves on to Class 2 rapids, and ends with a river run through four rapids.",
             "location": "Uttarakhand",
             "elevation": 1115,
             "duration": 4,
@@ -12271,7 +12275,14 @@
             ],
             "type": [],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "February",
+                "March",
+                "April",
+                "May"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:basic-kayaking-course-rishikesh"
@@ -12280,7 +12291,7 @@
         {
             "uid": "dodital-trek",
             "title": "Dodital Darwa Pass Trek",
-            "description": "",
+            "description": "A walk through oak and rhododendron forest from Agoda village to Dodital, a trout-filled lake that local tradition links to the birth of Ganesha. From the lake you climb to Darwa Pass, which looks towards Bandarpunch, and return the same way.",
             "location": "Uttarakhand",
             "elevation": 13615,
             "duration": 6,
@@ -12288,9 +12299,16 @@
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "May",
+                "June",
+                "September",
+                "October"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:dodital-trek"
@@ -12299,7 +12317,7 @@
         {
             "uid": "gulabi-kantha-trek",
             "title": "Gulabi Kantha Trek",
-            "description": "",
+            "description": "A quiet ridge trek above Hanuman Chatti in the Yamunotri valley. The trail climbs through forest to the meadow at Seema Thatch and on to the Gulabi Kantha summit, with views of the Bandarpunch range. Expect snow in winter.",
             "location": "Uttarakhand",
             "elevation": 12418,
             "duration": 5,
@@ -12307,9 +12325,19 @@
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "April",
+                "May",
+                "June",
+                "September",
+                "October",
+                "November",
+                "December"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:gulabi-kantha-trek",
@@ -12319,7 +12347,7 @@
         {
             "uid": "hampta-pass-chandratal-lake-trek",
             "title": "Hampta Pass Trek",
-            "description": "",
+            "description": "This crossing takes you from the green forests of the Kullu valley to the dry mountains of Lahaul in a few days. After Hampta Pass the trail drops to Chhatru, from where a drive leads to the high-altitude lake of Chandratal.",
             "location": "Himachal Pradesh",
             "elevation": 13780,
             "duration": 5,
@@ -12327,9 +12355,16 @@
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "June",
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:hampta-pass-chandratal-lake-trek"
@@ -12338,7 +12373,7 @@
         {
             "uid": "integrated-basic-kayaking-course",
             "title": "Integrated Basic Kayaking Course",
-            "description": "",
+            "description": "A week-long kayaking course on the Ganga around Rishikesh. You practise at Neem Beach and Brahmapuri, learn the Eskimo roll in a pool, and finish with longer river runs and ferry practice.",
             "location": "Uttarakhand",
             "elevation": 1115,
             "duration": 7,
@@ -12348,7 +12383,14 @@
             ],
             "type": [],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "February",
+                "March",
+                "April",
+                "May"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:integrated-basic-kayaking-course"
@@ -12357,7 +12399,7 @@
         {
             "uid": "leh-tso-moriri-cycling-expedition",
             "title": "Leh Tso Moriri Cycling Expedition",
-            "description": "",
+            "description": "A road cycling journey from Leh along the Indus valley and over high plateau country to Karzok, on the shore of Tso Moriri. The days are long and the air is thin, so time to acclimatise in Leh is part of the plan.",
             "location": "Ladakh",
             "elevation": 15912,
             "duration": 9,
@@ -12365,9 +12407,16 @@
             "difficulty": [
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "June",
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:leh-tso-moriri-cycling-expedition"
@@ -12376,7 +12425,7 @@
         {
             "uid": "manali-leh-cycle-expedition",
             "title": "Manali Khardung La Cycle Expedition",
-            "description": "",
+            "description": "A demanding ride along the Manali to Leh highway and on to Khardung La. The route crosses Rohtang La, Baralacha La, Nakee La, Lachung La and Taglang La, with camps in some of the emptiest country in the Himalaya.",
             "location": "Ladakh",
             "elevation": 18379,
             "duration": 12,
@@ -12384,9 +12433,15 @@
             "difficulty": [
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:manali-leh-cycle-expedition"
@@ -12395,7 +12450,7 @@
         {
             "uid": "sach-pass-cycling",
             "title": "Saach Pass Cycling Expedition",
-            "description": "",
+            "description": "A long ride from Manali through Lahaul and the remote Pangi valley, then over Sach Pass to Chamba, Dalhousie and McLeod Ganj. Rough roads, big climbs and few towns make it a trip for experienced cyclists.",
             "location": "Himachal Pradesh",
             "elevation": 14403,
             "duration": 10,
@@ -12403,9 +12458,15 @@
             "difficulty": [
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:sach-pass-cycling"
@@ -12414,7 +12475,7 @@
         {
             "uid": "spiti-winter-homestay-trail",
             "title": "Spiti Valley Winter Trail",
-            "description": "",
+            "description": "A winter journey through Spiti by road and on foot, staying with local families. It visits Tabo, Key Monastery, Kibber, Chicham, Langza and Dhankar while the valley is under snow. Temperatures fall far below freezing.",
             "location": "Himachal Pradesh",
             "elevation": 15049,
             "duration": 9,
@@ -12422,9 +12483,15 @@
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:spiti-winter-homestay-trail"
@@ -12433,7 +12500,7 @@
         {
             "uid": "guwahati-tawang-bam-la-cycling",
             "title": "Tawang Bum La Cycling Expedition",
-            "description": "",
+            "description": "A cycling journey from the foothills at Bhalukpong up through Bomdila and Dirang, over Se La to the monastery town of Tawang, and on to Bum La near the border with Tibet. Visitors need permits for this region.",
             "location": "Arunachal Pradesh",
             "elevation": 15190,
             "duration": 11,
@@ -12441,9 +12508,16 @@
             "difficulty": [
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:guwahati-tawang-bam-la-cycling"
@@ -12452,7 +12526,7 @@
         {
             "uid": "chopta-chandrashila-trek",
             "title": "Tungnath Chandrashila Trek (Via Deoria Tal)",
-            "description": "",
+            "description": "A short trek from Sari village to the lake of Deoria Tal and through forest and meadow to Tungnath, one of the Panch Kedar temples. A final climb leads to Chandrashila, with a wide view that includes Nanda Devi and Chaukhamba.",
             "location": "Uttarakhand",
             "elevation": 12139,
             "duration": 5,
@@ -12460,9 +12534,19 @@
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "June",
+                "September",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "bikat-adventures:chopta-chandrashila-trek"
@@ -12471,7 +12555,7 @@
         {
             "uid": "aancha-top-trek",
             "title": "Aancha Top Trek",
-            "description": "",
+            "description": "A forest and ridge trek from Ranachatti in the Yamunotri valley. The trail passes the camps at Bamsingh and Dinnala before crossing Aancha Top. It is usually under snow from December to February, and rhododendrons flower in spring.",
             "location": "Uttarakhand",
             "elevation": 12500,
             "duration": 6,
@@ -12480,9 +12564,17 @@
                 "easy",
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "December",
+                "January",
+                "February",
+                "March",
+                "April"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:aancha-top-yamunotri-trek",
@@ -12492,8 +12584,8 @@
         {
             "uid": "ala-kul-trek-kyrgyzstan",
             "title": "Ala-Kul Trek - Kyrgyzstan",
-            "description": "",
-            "location": "",
+            "description": "A mountain trek near Karakol in the Tian Shan range. The route goes through the Altyn Arashan valley, known for its hot springs, and crosses high ground to Ala-Kul, a turquoise lake held between rocky, glaciated peaks.",
+            "location": "Kyrgyzstan",
             "elevation": 12750,
             "duration": 6,
             "distance": null,
@@ -12501,9 +12593,15 @@
                 "moderate",
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:ala-kul-trek-kyrgyzstan"
@@ -12512,17 +12610,26 @@
         {
             "uid": "amarkantak-river-trail-madhya-pradesh",
             "title": "Amarkantak River Trail",
-            "description": "",
-            "location": "",
+            "description": "An easy walk through the forests and river country around Amarkantak, the hill town where the Narmada rises. The trail starts at Johila Dam and camps at Padouna and Shambhu Sarovar before ending at Damgarh.",
+            "location": "Madhya Pradesh",
             "elevation": 2004,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:amarkantak-river-trail-madhya-pradesh"
@@ -12531,17 +12638,25 @@
         {
             "uid": "andaman-coastline-trek",
             "title": "Andaman Coastline Trek",
-            "description": "",
-            "location": "",
+            "description": "A coastal trek near Sri Vijaya Puram (Port Blair). It goes down through rainforest from Mount Manipur to Madhuban Beach, follows the shore to Kalatang, and continues along quiet beaches between forest and sea.",
+            "location": "Andaman and Nicobar Islands",
             "elevation": 1257,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "December",
+                "January",
+                "February",
+                "March",
+                "April"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:andaman-coastline-trek"
@@ -12550,17 +12665,26 @@
         {
             "uid": "bananthimari-betta-trek",
             "title": "Bananthimari Betta Trek",
-            "description": "",
-            "location": "",
+            "description": "A weekend hill walk near Kanakapura, within easy reach of Bengaluru. The trail climbs through dry scrub and over granite slopes to a summit that looks out across the surrounding hills and forest.",
+            "location": "Karnataka",
             "elevation": 3440,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:bananthimari-betta-trek"
@@ -12569,17 +12693,28 @@
         {
             "uid": "benog-tibba-family-trek",
             "title": "Benog Tibba Family Trek",
-            "description": "",
-            "location": "",
+            "description": "A gentle overnight trek near Mussoorie, planned for families with children. The trail starts near Cloud End and passes through oak and deodar forest in the Benog Wildlife Sanctuary to a hilltop with mountain views.",
+            "location": "Uttarakhand",
             "elevation": 7270,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "June",
+                "September",
+                "October",
+                "November",
+                "December"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:benog-tibba-family-trek"
@@ -12588,17 +12723,28 @@
         {
             "uid": "benog-tibba-trek",
             "title": "Benog Tibba Trek",
-            "description": "",
-            "location": "",
+            "description": "A short overnight trek near Mussoorie and a good first Himalayan walk. The trail starts near Cloud End and goes through oak and deodar forest in the Benog Wildlife Sanctuary to a hilltop with mountain views.",
+            "location": "Uttarakhand",
             "elevation": 7270,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "June",
+                "September",
+                "October",
+                "November",
+                "December"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:benog-tibba-trek"
@@ -12607,17 +12753,26 @@
         {
             "uid": "biligundlu-cauvery-river-trek",
             "title": "Biligundlu Cauvery River Trek",
-            "description": "",
-            "location": "",
+            "description": "An easy weekend walk along the Cauvery river from Biligundlu village to a riverside camp at Rasimanal and back. The trail stays close to the water, through dry forest that is home to elephants and many birds.",
+            "location": "Tamil Nadu",
             "elevation": null,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:biligundlu-cauvery-river-trek"
@@ -12626,8 +12781,8 @@
         {
             "uid": "chandrabhaga-glaciers-trek",
             "title": "Chandrabhaga Glaciers Trek",
-            "description": "",
-            "location": "",
+            "description": "A high-altitude trek from Baralacha La into the glaciers of Lahaul. From the Lunar campsite you walk to a glacier viewpoint and past high glacial lakes. Camps are very high, so acclimatising at Darcha matters.",
+            "location": "Himachal Pradesh",
             "elevation": 17340,
             "duration": 7,
             "distance": null,
@@ -12635,9 +12790,15 @@
                 "moderate",
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:chandrabhaga-glaciers-trek"
@@ -12646,17 +12807,26 @@
         {
             "uid": "channarayana-durga-weekend-trek",
             "title": "Channarayana Durga Weekend Trek",
-            "description": "",
-            "location": "",
+            "description": "A weekend trek to the hill fort of Channarayana Durga, north of Bengaluru. The path climbs over open rock past old fort walls and gateways, with wide views over the plains.",
+            "location": "Karnataka",
             "elevation": 3790,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:channarayana-durga-weekend-trek"
@@ -12665,17 +12835,26 @@
         {
             "uid": "chhattisgarh-jungle-trek-guru-ghasi-das-national-park",
             "title": "Chhattisgarh Jungle Trek",
-            "description": "",
-            "location": "",
+            "description": "A jungle trek through the forests of Guru Ghasidas National Park. The route links Turripani, Tadiyabaan and Pandopara, crossing streams, grassland and sal forest in a part of India that sees few trekkers.",
+            "location": "Chhattisgarh",
             "elevation": 2820,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:chhattisgarh-jungle-trek-guru-ghasi-das-national-park"
@@ -12684,7 +12863,7 @@
         {
             "uid": "chirbatiya-weekend-trek",
             "title": "Chirbatiya Weekend Trek",
-            "description": "",
+            "description": "A short trek from Chirbatiya village through forest to Rai and the open Patangnia Meadows. It suits beginners with only a weekend, and offers mountain views in clear weather. Snow is possible in winter.",
             "location": "Uttarakhand",
             "elevation": 8402,
             "duration": 3,
@@ -12692,9 +12871,17 @@
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "May",
+                "June",
+                "September",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:chirbatiya-weekend-trek",
@@ -12704,17 +12891,23 @@
         {
             "uid": "choharnag-lakes-trek",
             "title": "Choharnag Lakes Trek",
-            "description": "",
-            "location": "",
+            "description": "A summer trek to a group of alpine lakes near Margan Top in south Kashmir. The trail climbs from Mattigawran through meadows used by shepherds to a camp at Choharnag, with a further climb to Khelansar Lake.",
+            "location": "Jammu and Kashmir",
             "elevation": 14070,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:choharnag-lakes-trek"
@@ -12723,8 +12916,8 @@
         {
             "uid": "coorg-nelji-hill-trek",
             "title": "Coorg Nelji Hill Trek",
-            "description": "",
-            "location": "",
+            "description": "A weekend in the coffee country of Coorg (Kodagu). You stay at a homestay in Nelji and walk through plantations and forest to the grassy top of Maakath Motte.",
+            "location": "Karnataka",
             "elevation": null,
             "duration": 2,
             "distance": null,
@@ -12732,9 +12925,18 @@
                 "easy",
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:coorg-nelji-hill-trek"
@@ -12743,17 +12945,24 @@
         {
             "uid": "goa-netravali-forest-trek",
             "title": "Goa Netravali Forest Trek",
-            "description": "",
-            "location": "",
+            "description": "A walk through the inland side of Goa, in the forests of Netravali Wildlife Sanctuary. The trail visits Siddha Parvat and Savri Waterfall, passing through dense Western Ghats forest far from the beaches.",
+            "location": "Goa",
             "elevation": null,
             "duration": 3,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "November",
+                "December",
+                "January",
+                "February"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:goa-netravali-forest-trek"
@@ -12762,17 +12971,25 @@
         {
             "uid": "gokarna-coastal-trek",
             "title": "Gokarna Coastal Trek",
-            "description": "",
-            "location": "",
+            "description": "A weekend on the Karnataka coast that combines sea and forest. The first day follows the shore from Manjuguni village to a secluded beach, and the second walks through the Motigudda forest to Achave.",
+            "location": "Karnataka",
             "elevation": 2782,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:gokarna-coastal-trek"
@@ -12781,8 +12998,8 @@
         {
             "uid": "gutirayan-peak-trek",
             "title": "Gutirayan Peak Trek",
-            "description": "",
-            "location": "",
+            "description": "A day trek in the forested hills south of Hosur. The trail climbs from Kodakarai village to Gutirayan Peak, with views over the forests on either side of the Cauvery valley.",
+            "location": "Tamil Nadu",
             "elevation": 4575,
             "duration": 1,
             "distance": null,
@@ -12790,9 +13007,18 @@
                 "easy",
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:gutirayan-peak-trek"
@@ -12801,17 +13027,26 @@
         {
             "uid": "kodaikanal-black-rock-hill-trek",
             "title": "Kodaikanal Black Rock Hill Trek",
-            "description": "",
-            "location": "",
+            "description": "An easy weekend trek in the lower Palani Hills near Kodaikanal. The walk goes through plantation and forest to the open top of Black Rock Hill, which looks over the valleys below.",
+            "location": "Tamil Nadu",
             "elevation": 5150,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:kodaikanal-black-rock-hill-trek"
@@ -12820,17 +13055,25 @@
         {
             "uid": "mahabaleshwar-range-trek-sahyadri",
             "title": "Mahabaleshwar Range Trek",
-            "description": "",
-            "location": "",
+            "description": "A multi-day trek in the Sahyadri mountains around Mahabaleshwar. It covers classic Western Ghats country: steep basalt cliffs, evergreen forest and long views over deep valleys.",
+            "location": "Maharashtra",
             "elevation": 4300,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:mahabaleshwar-range-trek-sahyadri"
@@ -12839,17 +13082,26 @@
         {
             "uid": "manali-kaisdhar-trek",
             "title": "Manali Kaisdhar Trek for Beginners",
-            "description": "",
-            "location": "",
+            "description": "A gentle first trek in the Kullu valley. After a practice walk near Manali, the trail goes through deodar forest from Lot village to the meadow of Kaisdhar and down to Peej village.",
+            "location": "Himachal Pradesh",
             "elevation": 8300,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "April",
+                "May",
+                "June",
+                "September",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:manali-kaisdhar-trek"
@@ -12858,17 +13110,24 @@
         {
             "uid": "mural-danda-trek",
             "title": "Mural Danda Exploration",
-            "description": "",
-            "location": "",
+            "description": "A ridge trek in the Rohru region of Himachal. The route climbs from Dumrera through forest and meadow to a high camp and crosses the long Mural Danda ridge to Ropra. It is best known as a snow trek.",
+            "location": "Himachal Pradesh",
             "elevation": 12300,
             "duration": 5,
             "distance": null,
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:mural-danda-trek"
@@ -12877,17 +13136,26 @@
         {
             "uid": "narmada-backwaters-trek",
             "title": "Narmada Backwaters Trek",
-            "description": "",
-            "location": "",
+            "description": "An easy trek beside the wide backwaters of the Narmada in Alirajpur district. The trail links villages and low hills around Kherwada and Khadambli, with camps by the water and a climb to Jalsindhi Top.",
+            "location": "Madhya Pradesh",
             "elevation": 350,
             "duration": 3,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:narmada-backwaters-trek"
@@ -12896,17 +13164,24 @@
         {
             "uid": "odisha-debrigarh-sanctuary-trek",
             "title": "Odisha Debrigarh Sanctuary Trek",
-            "description": "",
-            "location": "",
+            "description": "A forest and lakeside trek in Debrigarh Wildlife Sanctuary, on the edge of the Hirakud reservoir. The days combine walking through dry forest with ferry rides to Bat Island and Cattle Island.",
+            "location": "Odisha",
             "elevation": null,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "November",
+                "December",
+                "January",
+                "February"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:odisha-debrigarh-sanctuary-trek"
@@ -12915,17 +13190,26 @@
         {
             "uid": "patalkot-gorge-trek-madhya-pradesh",
             "title": "Patalkot Gorge Trek",
-            "description": "",
-            "location": "",
+            "description": "A trek into Patalkot, a deep horseshoe-shaped valley in the Satpura hills that is home to Bharia and Gond communities. The route goes down into the gorge, camps inside it, and climbs back out to the cliff top.",
+            "location": "Madhya Pradesh",
             "elevation": 2004,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:patalkot-gorge-trek-madhya-pradesh"
@@ -12934,17 +13218,26 @@
         {
             "uid": "pench-tiger-trail",
             "title": "Pench Tiger Trail",
-            "description": "",
-            "location": "",
+            "description": "An easy forest walk in the landscape around Pench Tiger Reserve. The trail passes Nayegaon Lake and Nalyer before reaching Jhandi Matta, through teak forest where deer and birds are common and signs of larger animals may be seen.",
+            "location": "Madhya Pradesh",
             "elevation": 2004,
             "duration": 4,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:pench-tiger-trail"
@@ -12953,8 +13246,8 @@
         {
             "uid": "sanjay-dubri-lakes-trek-madhya-pradesh",
             "title": "Sanjay Dubri Lakes Trek",
-            "description": "",
-            "location": "",
+            "description": "A forest trek in the Sanjay Dubri area of eastern Madhya Pradesh. The route links Jamdhar Lake, the clearing at Barhatola and Sehra Lake, with camps in quiet sal forest.",
+            "location": "Madhya Pradesh",
             "elevation": 1400,
             "duration": 5,
             "distance": null,
@@ -12962,9 +13255,18 @@
                 "easy",
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:sanjay-dubri-lakes-trek-madhya-pradesh"
@@ -12973,17 +13275,24 @@
         {
             "uid": "spiti-monastery-trek",
             "title": "Spiti Monastery Trek",
-            "description": "",
-            "location": "",
+            "description": "A village-to-village trek across the high plateau above the Spiti river. It links Langza, Hikkim, Komic, Demul, Lhalung and Dhankar, passing old monasteries and barley fields, with a side walk to Dhankar lake.",
+            "location": "Himachal Pradesh",
             "elevation": 15640,
             "duration": 7,
             "distance": null,
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "June",
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:spiti-monastery-trek"
@@ -12992,17 +13301,26 @@
         {
             "uid": "vellore-amirthi-forest-trek",
             "title": "Vellore Amirthi Forest Trek",
-            "description": "",
-            "location": "",
+            "description": "An easy weekend forest trek near Vellore. It starts at Amirthi Zoological Park and climbs into the Javadi Hills to Keelkollai village, returning through forest and past streams.",
+            "location": "Tamil Nadu",
             "elevation": null,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:vellore-amirthi-forest-trek"
@@ -13011,8 +13329,8 @@
         {
             "uid": "winter-camp-south-india",
             "title": "Winter Trekking Camp for Children",
-            "description": "",
-            "location": "",
+            "description": "A three-day outdoor camp for children at a trekking campus north of Bengaluru. It mixes camping skills, games and nature activities with a trek to the hill fort of Channarayana Durga.",
+            "location": "Karnataka",
             "elevation": 3790,
             "duration": 3,
             "distance": null,
@@ -13021,7 +13339,10 @@
             ],
             "type": [],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "December",
+                "January"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:winter-camp-south-india"
@@ -13030,17 +13351,26 @@
         {
             "uid": "yelagiri-nature-camp-trek",
             "title": "Yelagiri Nature Camp & Trek",
-            "description": "",
-            "location": "",
+            "description": "A relaxed weekend camp in the Yelagiri hills, with nature activities and an early morning trek to Swami Malai, a popular viewpoint over the surrounding villages and plains.",
+            "location": "Tamil Nadu",
             "elevation": 4626,
             "duration": 2,
             "distance": null,
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "October",
+                "November",
+                "December",
+                "January",
+                "February",
+                "March"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:yelagiri-nature-camp-trek"
@@ -13049,17 +13379,24 @@
         {
             "uid": "ali-bedni-bugyal-youth-camp-trek",
             "title": "Youth Camp on Ali Bedni Bugyal",
-            "description": "",
-            "location": "",
+            "description": "A longer camp for young people on the trail to Ali and Bedni Bugyal, two of the largest high meadows in Uttarakhand. Extra days at Gehroli Patal and Abin Kharak leave time to explore and learn outdoor skills.",
+            "location": "Uttarakhand",
             "elevation": 12550,
             "duration": 9,
             "distance": null,
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "May",
+                "June",
+                "September",
+                "October"
+            ],
             "itinerary": null,
             "offers": [
                 "indiahikes:ali-bedni-bugyal-youth-camp-trek"
@@ -13068,7 +13405,7 @@
         {
             "uid": "Bajre-Dara-trek",
             "title": "Bajre Dara Trek",
-            "description": "",
+            "description": "A quiet trek in West Sikkim, away from the busy Goechala trail. It climbs through rhododendron and bamboo forest to Bajre Dara, a viewpoint for the Kanchenjunga range, and ends at the sacred Khecheopalri Lake.",
             "location": "Sikkim",
             "elevation": 11000,
             "duration": 5,
@@ -13076,9 +13413,16 @@
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "October",
+                "November",
+                "December"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:Bajre-Dara-trek"
@@ -13087,7 +13431,7 @@
         {
             "uid": "binsar-trek",
             "title": "Binsar Weekend Trek",
-            "description": "",
+            "description": "A weekend walk in Kumaon through the oak and rhododendron forest of Binsar Wildlife Sanctuary to Dhaulchina. On clear days there are views of Trishul, Nanda Devi and Panchachuli. The trip also visits the temples of Jageshwar.",
             "location": "Uttarakhand",
             "elevation": 7400,
             "duration": 2,
@@ -13095,9 +13439,18 @@
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "October",
+                "November",
+                "December"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:binsar-trek"
@@ -13106,7 +13459,7 @@
         {
             "uid": "chopta-chandrashila-3-day-trek",
             "title": "Chopta Chandrashila 3 Day Trek",
-            "description": "",
+            "description": "The short version of the Chandrashila trek. From Baniyakund you climb through Chopta to the temple of Tungnath and on to the Chandrashila summit in one day, with wide views of the Garhwal Himalaya.",
             "location": "Uttarakhand",
             "elevation": 12000,
             "duration": 3,
@@ -13114,9 +13467,18 @@
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "April",
+                "May",
+                "June",
+                "September",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:chopta-chandrashila-3-day-trek"
@@ -13125,7 +13487,7 @@
         {
             "uid": "dudhatoli-trek",
             "title": "Dudhatoli Trek",
-            "description": "",
+            "description": "A gentle trek over the forested Dudhatoli range in the middle of Garhwal. The trail passes the old temple of Binsar Mahadev and shepherds' meadows at Udayaramun Kharak before ending at Bhararisain.",
             "location": "Uttarakhand",
             "elevation": 9982,
             "duration": 5,
@@ -13133,9 +13495,18 @@
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "April",
+                "May",
+                "June",
+                "September",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:dudhatoli-trek"
@@ -13144,7 +13515,7 @@
         {
             "uid": "gaumukh-gangotri-trek",
             "title": "Gaumukh Gangotri Trek",
-            "description": "",
+            "description": "A walk up the Bhagirathi valley from the temple town of Gangotri to Gaumukh, the snout of the Gangotri glacier and source of the river. The trail passes Chirbasa and Bhojwasa, with views of the Bhagirathi peaks. A permit is needed.",
             "location": "Uttarakhand",
             "elevation": 13400,
             "duration": 6,
@@ -13152,9 +13523,16 @@
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "May",
+                "June",
+                "September",
+                "October"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:gaumukh-gangotri-trek"
@@ -13163,7 +13541,7 @@
         {
             "uid": "ghorepani-poonhill-trek",
             "title": "Ghorepani Poonhill Trek",
-            "description": "",
+            "description": "A popular short trek in the Annapurna foothills. Stone paths lead through rhododendron forest to Ghorepani, with a dawn climb to Poon Hill for views of Dhaulagiri and Annapurna, and on to the Gurung village of Ghandruk.",
             "location": "Nepal",
             "elevation": 8900,
             "duration": 5,
@@ -13171,9 +13549,18 @@
             "difficulty": [
                 "easy"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "October",
+                "November",
+                "December"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:ghorepani-poonhill-trek"
@@ -13182,7 +13569,7 @@
         {
             "uid": "kang-yaste-I-and-kang-yaste-II-Peak-Expedition",
             "title": "Kang Yatse 1 & 2 Twin Peak Expedition",
-            "description": "",
+            "description": "A mountaineering expedition to two peaks above the Markha valley in Ladakh. The team treks from Skiu to Nimaling, sets high camps on Kang Yatse I and climbs Kang Yatse II afterwards. It needs earlier climbing experience.",
             "location": "Ladakh",
             "elevation": 21000,
             "duration": 15,
@@ -13190,9 +13577,14 @@
             "difficulty": [
                 "challenging"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "July",
+                "August"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:kang-yaste-I-and-kang-yaste-II-Peak-Expedition"
@@ -13201,7 +13593,7 @@
         {
             "uid": "Kang-yaste-I",
             "title": "Kang Yatse 1 Peak Expedition",
-            "description": "",
+            "description": "An expedition to Kang Yatse I, the higher summit of the Kang Yatse massif in Ladakh. The approach follows the Markha valley to Nimaling, with camps on the mountain before the summit climb. It needs technical climbing skills.",
             "location": "Ladakh",
             "elevation": 21000,
             "duration": 13,
@@ -13209,9 +13601,14 @@
             "difficulty": [
                 "challenging"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "July",
+                "August"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:Kang-yaste-I"
@@ -13220,7 +13617,7 @@
         {
             "uid": "langtang-kyanjin-gompa-trek",
             "title": "Langtang Kyanjin Gompa Trek",
-            "description": "",
+            "description": "A trek up the Langtang valley, north of Kathmandu near the Tibetan border. The trail climbs through forest to Tamang villages and Kyanjin Gompa, with a hike up Tserko Ri for views of the peaks around Langtang Lirung.",
             "location": "Nepal",
             "elevation": 16400,
             "duration": 10,
@@ -13228,9 +13625,17 @@
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:langtang-kyanjin-gompa-trek"
@@ -13239,7 +13644,7 @@
         {
             "uid": "Lobuche-Peak-Trek",
             "title": "Lobuche Peak Trek",
-            "description": "",
+            "description": "A climb of Lobuche Peak combined with the Everest Base Camp trek. The route goes through Namche, Tengboche and Dingboche, visits Base Camp and Kala Patthar, and then moves to a high camp for the summit.",
             "location": "Nepal",
             "elevation": 20100,
             "duration": 18,
@@ -13247,9 +13652,16 @@
             "difficulty": [
                 "challenging"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "April",
+                "May",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:Lobuche-Peak-Trek"
@@ -13258,7 +13670,7 @@
         {
             "uid": "manaslu-circuit-trek",
             "title": "Manaslu Circuit Trek",
-            "description": "",
+            "description": "A remote circuit around Manaslu, the eighth-highest mountain in the world. The trail follows the Budhi Gandaki river through Gurung and Tibetan villages, crosses the high Larkya Pass and descends to Bimthang. It needs a special permit.",
             "location": "Nepal",
             "elevation": 17100,
             "duration": 14,
@@ -13266,9 +13678,17 @@
             "difficulty": [
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:manaslu-circuit-trek"
@@ -13277,7 +13697,7 @@
         {
             "uid": "mardi-himal-trek",
             "title": "Mardi Himal Trek",
-            "description": "",
+            "description": "A short, quieter trek near Pokhara along a ridge east of the Annapurna Sanctuary. The path leaves the forest at Badal Danda and climbs to Mardi Himal Base Camp, with close views of Machapuchare.",
             "location": "Nepal",
             "elevation": 14800,
             "duration": 6,
@@ -13285,9 +13705,17 @@
             "difficulty": [
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "March",
+                "April",
+                "May",
+                "October",
+                "November"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:mardi-himal-trek"
@@ -13296,7 +13724,7 @@
         {
             "uid": "mount-elbrus-expedition",
             "title": "Mount Elbrus Expedition",
-            "description": "",
+            "description": "An expedition to the top of Mount Elbrus, a dormant volcano in the Caucasus and usually counted as the highest mountain in Europe. Climbers acclimatise around Cheget and Pastukhov Rocks. Cold, wind and altitude are the main challenges.",
             "location": "Russia",
             "elevation": 18510,
             "duration": 8,
@@ -13304,9 +13732,16 @@
             "difficulty": [
                 "challenging"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "June",
+                "July",
+                "August",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:mount-elbrus-expedition"
@@ -13315,7 +13750,7 @@
         {
             "uid": "mukta-top-trek",
             "title": "Mukta Top Trek",
-            "description": "",
+            "description": "A forest and meadow trek from Kuflon, near Uttarkashi. The trail passes Shiladhuni and Chaiththar to the small lake of Mukta Tal, then climbs to Mukta Top. The upper meadows are under snow in winter.",
             "location": "Uttarakhand",
             "elevation": 11820,
             "duration": 6,
@@ -13324,9 +13759,21 @@
                 "easy",
                 "moderate"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "January",
+                "February",
+                "March",
+                "April",
+                "May",
+                "September",
+                "October",
+                "November",
+                "December"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:mukta-top-trek"
@@ -13335,7 +13782,7 @@
         {
             "uid": "panchkedar-trek",
             "title": "Panchkedar Trek & Drive",
-            "description": "",
+            "description": "A pilgrimage by road and on foot to the five Shiva temples of the Panch Kedar: Kedarnath, Tungnath, Rudranath, Madhmaheshwar and Kalpeshwar. Several separate climbs make it a long trip. Most of the temples close in winter.",
             "location": "Uttarakhand",
             "elevation": 12000,
             "duration": 12,
@@ -13344,9 +13791,16 @@
                 "moderate",
                 "difficult"
             ],
-            "type": [],
+            "type": [
+                "trek"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "May",
+                "June",
+                "September",
+                "October"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:panchkedar-trek"
@@ -13355,7 +13809,7 @@
         {
             "uid": "satopanth-peak-expedition",
             "title": "Satopanth Peak Expedition",
-            "description": "",
+            "description": "A serious expedition to Satopanth, a peak of over 7,000 metres in the Gangotri region. The approach passes Bhojwasa and Nandanvan to a base camp at Vasuki Tal. It is only for climbers with experience at high altitude.",
             "location": "Uttarakhand",
             "elevation": 23210,
             "duration": 22,
@@ -13363,9 +13817,15 @@
             "difficulty": [
                 "challenging"
             ],
-            "type": [],
+            "type": [
+                "expedition"
+            ],
             "tags": [],
-            "bestTimeToTarget": [],
+            "bestTimeToTarget": [
+                "May",
+                "June",
+                "September"
+            ],
             "itinerary": null,
             "offers": [
                 "trek-the-himalayas:satopanth-peak-expedition"
