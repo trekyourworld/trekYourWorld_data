@@ -2258,6 +2258,8 @@
                 ]
             },
             "offers": [
+                "bikat-adventures:chopta-chandrashila-trek",
+                "indiahikes:deoriatal-chandrashila-trek",
                 "trek-the-himalayas:chopta-chandrashila-deoria-tal-trek"
             ]
         },
@@ -2645,118 +2647,6 @@
             ]
         },
         {
-            "title": "Deoriatal Chandrashila Trek",
-            "uid": "deoriatal-chandrashila-trek",
-            "description": "Deoriatal Chandrashila Trek is a versatile trek offering a mix of forests, lakes, and summit views. The highlight is the 360-degree panorama from Chandrashila summit, including Nanda Devi, Trishul, and Chaukhamba. The trail is accessible year-round and is perfect for beginners, families, and photographers.",
-            "elevation": 12083,
-            "duration": 6,
-            "difficulty": [
-                "easy",
-                "moderate"
-            ],
-            "location": "Uttarakhand",
-            "distance": 32,
-            "tags": [
-                "Easy-moderate",
-                "January",
-                "February",
-                "Easy-Moderate",
-                "June",
-                "Summer (May, Jun)",
-                "Spring",
-                "May",
-                "Winter",
-                "Winter (Dec, Jan, Feb)",
-                "October",
-                "Post Monsoon Trek",
-                "September",
-                "Summer",
-                "November",
-                "April",
-                "March",
-                "December",
-                "Autumn Trek"
-            ],
-            "type": [
-                "trek"
-            ],
-            "bestTimeToTarget": [
-                "January",
-                "February",
-                "March",
-                "April",
-                "May",
-                "June",
-                "September",
-                "October",
-                "November",
-                "December"
-            ],
-            "itinerary": {
-                "start": "Haridwar",
-                "end": "Haridwar",
-                "stops": [
-                    {
-                        "day": 1,
-                        "title": "Haridwar to Sari Village",
-                        "description": "Begin with a scenic drive from Haridwar (1,030 ft) to Sari Village (6,600 ft), a journey of approximately 7-8 hours through the mountains of Uttarakhand. Pass through Devprayag, the confluence of the Alaknanda and Bhagirathi rivers forming the Ganges. Sari is a charming traditional village offering beautiful views of the surrounding valleys. Overnight in a guesthouse with a briefing about the trek ahead.",
-                        "distance": 210,
-                        "elevation_gain": 5570,
-                        "elevation_loss": 0,
-                        "current_elevation": 6600
-                    },
-                    {
-                        "day": 2,
-                        "title": "Sari to Deoriatal Lake",
-                        "description": "After breakfast, trek from Sari to the pristine Deoriatal Lake (7,850 ft), a moderate 2-3 hour climb through oak and rhododendron forests. The lake offers stunning reflections of Chaukhamba peaks. Spend the afternoon exploring the lake and its surroundings. Camp beside the lake under a starry sky.",
-                        "distance": 3,
-                        "elevation_gain": 1250,
-                        "elevation_loss": 0,
-                        "current_elevation": 7850
-                    },
-                    {
-                        "day": 3,
-                        "title": "Deoriatal to Rohini Bugyal",
-                        "description": "Trek from Deoriatal to Rohini Bugyal (8,700 ft), a beautiful alpine meadow. The trail passes through dense forests, small clearings, and offers glimpses of snow-capped peaks. Camp at Rohini Bugyal with panoramic views of the Greater Himalayan ranges.",
-                        "distance": 7,
-                        "elevation_gain": 850,
-                        "elevation_loss": 0,
-                        "current_elevation": 8700
-                    },
-                    {
-                        "day": 4,
-                        "title": "Rohini Bugyal to Chopta",
-                        "description": "Trek from Rohini Bugyal to Chopta (9,600 ft), known as the 'Mini Switzerland of India' for its beautiful meadows. The trail ascends gradually through forests and meadows, with spectacular views of the Himalayan peaks. Overnight in tents or a guesthouse at Chopta.",
-                        "distance": 8,
-                        "elevation_gain": 900,
-                        "elevation_loss": 0,
-                        "current_elevation": 9600
-                    },
-                    {
-                        "day": 5,
-                        "title": "Chopta to Tungnath and Chandrashila, return to Chopta",
-                        "description": "Early morning trek from Chopta to Tungnath Temple (11,800 ft), the highest Shiva temple in the world. Continue to Chandrashila Peak (12,083 ft) for a 360-degree panoramic view of Himalayan peaks including Nanda Devi, Trishul, Kedar Peak, Bandarpunch, and Chaukhamba. Descend back to Chopta for overnight stay.",
-                        "distance": 10,
-                        "elevation_gain": 2483,
-                        "elevation_loss": 2483,
-                        "current_elevation": 9600
-                    },
-                    {
-                        "day": 6,
-                        "title": "Chopta to Haridwar",
-                        "description": "After breakfast, drive back to Haridwar (approximately 7-8 hours). The route offers beautiful views of the Garhwal Himalayas. Arrive in Haridwar by evening, concluding this spiritual and scenic Himalayan trek.",
-                        "distance": 210,
-                        "elevation_gain": 0,
-                        "elevation_loss": 8570,
-                        "current_elevation": 1030
-                    }
-                ]
-            },
-            "offers": [
-                "indiahikes:deoriatal-chandrashila-trek"
-            ]
-        },
-        {
             "title": "Dev Kyara Trek",
             "uid": "dev-kyara-trek",
             "description": "The Dev Kyara Trek is a delightful journey in the Indian Himalayas, taking you through lush green meadows, dense forests, and along sparkling streams. The trek offers stunning views of the surrounding peaks and valleys, and a chance to experience the rich biodiversity of the region. This trek is perfect for nature lovers and those seeking a peaceful escape in the mountains.",
@@ -2982,7 +2872,7 @@
             "title": "Dodital Darwa Pass Trek",
             "uid": "dodital-darwa-pass-trek",
             "description": "The Dodital Darwa Pass Trek is a beautiful and moderately challenging trek in the Indian Himalayas, taking you to the stunning Dodital Lake and over the Darwa Pass at an altitude of 11,400 ft. The trek offers breathtaking views of the surrounding peaks, valleys, and forests, and takes you through a diverse range of landscapes, from lush green meadows and forests to barren high-altitude deserts. Trekkers will also have the opportunity to experience the unique culture and traditions of the local people. This trek is perfect for those seeking a blend of adventure, natural beauty, and cultural immersion.",
-            "elevation": 11400,
+            "elevation": 13615,
             "duration": 7,
             "difficulty": [
                 "easy",
@@ -3070,6 +2960,7 @@
                 ]
             },
             "offers": [
+                "bikat-adventures:dodital-trek",
                 "trek-the-himalayas:dodital-darwa-pass-trek"
             ]
         },
@@ -4457,6 +4348,7 @@
                 ]
             },
             "offers": [
+                "bikat-adventures:hampta-pass-chandratal-lake-trek",
                 "indiahikes:hampta-pass",
                 "trek-the-himalayas:hampta-pass-trek"
             ]
@@ -12289,32 +12181,6 @@
             ]
         },
         {
-            "uid": "dodital-trek",
-            "title": "Dodital Darwa Pass Trek",
-            "description": "A walk through oak and rhododendron forest from Agoda village to Dodital, a trout-filled lake that local tradition links to the birth of Ganesha. From the lake you climb to Darwa Pass, which looks towards Bandarpunch, and return the same way.",
-            "location": "Uttarakhand",
-            "elevation": 13615,
-            "duration": 6,
-            "distance": 40,
-            "difficulty": [
-                "moderate"
-            ],
-            "type": [
-                "trek"
-            ],
-            "tags": [],
-            "bestTimeToTarget": [
-                "May",
-                "June",
-                "September",
-                "October"
-            ],
-            "itinerary": null,
-            "offers": [
-                "bikat-adventures:dodital-trek"
-            ]
-        },
-        {
             "uid": "gulabi-kantha-trek",
             "title": "Gulabi Kantha Trek",
             "description": "A quiet ridge trek above Hanuman Chatti in the Yamunotri valley. The trail climbs through forest to the meadow at Seema Thatch and on to the Gulabi Kantha summit, with views of the Bandarpunch range. Expect snow in winter.",
@@ -12342,32 +12208,6 @@
             "offers": [
                 "bikat-adventures:gulabi-kantha-trek",
                 "trek-the-himalayas:gulabi-kantha-trek"
-            ]
-        },
-        {
-            "uid": "hampta-pass-chandratal-lake-trek",
-            "title": "Hampta Pass Trek",
-            "description": "This crossing takes you from the green forests of the Kullu valley to the dry mountains of Lahaul in a few days. After Hampta Pass the trail drops to Chhatru, from where a drive leads to the high-altitude lake of Chandratal.",
-            "location": "Himachal Pradesh",
-            "elevation": 13780,
-            "duration": 5,
-            "distance": 35,
-            "difficulty": [
-                "moderate"
-            ],
-            "type": [
-                "trek"
-            ],
-            "tags": [],
-            "bestTimeToTarget": [
-                "June",
-                "July",
-                "August",
-                "September"
-            ],
-            "itinerary": null,
-            "offers": [
-                "bikat-adventures:hampta-pass-chandratal-lake-trek"
             ]
         },
         {
@@ -12521,35 +12361,6 @@
             "itinerary": null,
             "offers": [
                 "bikat-adventures:guwahati-tawang-bam-la-cycling"
-            ]
-        },
-        {
-            "uid": "chopta-chandrashila-trek",
-            "title": "Tungnath Chandrashila Trek (Via Deoria Tal)",
-            "description": "A short trek from Sari village to the lake of Deoria Tal and through forest and meadow to Tungnath, one of the Panch Kedar temples. A final climb leads to Chandrashila, with a wide view that includes Nanda Devi and Chaukhamba.",
-            "location": "Uttarakhand",
-            "elevation": 12139,
-            "duration": 5,
-            "distance": 30,
-            "difficulty": [
-                "easy"
-            ],
-            "type": [
-                "trek"
-            ],
-            "tags": [],
-            "bestTimeToTarget": [
-                "March",
-                "April",
-                "May",
-                "June",
-                "September",
-                "October",
-                "November"
-            ],
-            "itinerary": null,
-            "offers": [
-                "bikat-adventures:chopta-chandrashila-trek"
             ]
         },
         {
