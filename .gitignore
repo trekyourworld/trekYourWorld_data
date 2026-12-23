@@ -10,3 +10,4 @@ dist/
 
 .env
 output.json
+assets

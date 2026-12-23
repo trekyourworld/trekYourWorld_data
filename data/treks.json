@@ -13,8 +13,9 @@
             "location": "Uttarakhand",
             "distance": 30,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -84,31 +85,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:ali-bedni-bugyal-trek",
+                "indiahikes:ali-bedni-bugyal-trek",
+                "trek-the-himalayas:ali-bedni-bugyal-trek"
             ]
         },
         {
@@ -124,8 +104,9 @@
             "location": "Nepal",
             "distance": 64,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -221,19 +202,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:annapurna-base-camp-trek",
+                "indiahikes:annapurna-base-camp",
+                "trek-the-himalayas:annapurna-base-camp-trek"
             ]
         },
         {
@@ -248,8 +220,9 @@
             "location": "Nepal",
             "distance": 145,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -399,13 +372,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:annapurna-circuit-trek",
+                "trek-the-himalayas:annapurna-circuit-trek"
             ]
         },
         {
@@ -420,8 +389,9 @@
             "location": "Uttarakhand",
             "distance": 22,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -695,14 +665,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Auden's Col Expedition",
@@ -716,8 +679,9 @@
             "location": "Uttarakhand",
             "distance": 75,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -865,13 +829,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:audens-col-trek",
+                "trek-the-himalayas:audens-col-expedition"
             ]
         },
         {
@@ -886,8 +846,9 @@
             "location": "Uttarakhand",
             "distance": 43,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -981,13 +942,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:bagini-glacier-and-changbang-base-camp"
             ]
         },
         {
@@ -1002,8 +958,9 @@
             "location": "Uttarakhand",
             "distance": 24,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -1071,13 +1028,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:BagjiBugyalTrek"
             ]
         },
         {
@@ -1101,8 +1053,9 @@
                 "Summer",
                 "Autumn (Mid-Sep, Oct, Nov)"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -1188,13 +1141,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:bali-pass-trek",
+                "indiahikes:bali-pass-ruinsara-tal",
+                "trek-the-himalayas:bali-pass-trek"
             ]
         },
         {
@@ -1209,8 +1159,9 @@
             "location": "Uttarakhand",
             "distance": 22,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -1376,20 +1327,13 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Baraadsar Lake Trek",
             "uid": "baraadsar-lake-trek",
             "description": "The Baraadsar Lake Trek is a hidden gem in the Indian Himalayas, taking you to the pristine Baraadsar Lake, cradled at a high altitude. The trek offers a perfect blend of adventure and tranquility, with stunning views of the surrounding peaks and valleys. Trekkers will also experience the rich biodiversity of the region and the unique culture of the local villages.",
-            "elevation": 15092,
+            "elevation": 14000,
             "duration": 8,
             "difficulty": [
                 "difficult"
@@ -1397,117 +1341,18 @@
             "location": "Uttarakhand",
             "distance": 43,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
                 "September",
                 "October"
             ],
-            "itinerary": {
-                "start": "Dehradun",
-                "end": "Dehradun",
-                "stops": [
-                    {
-                        "day": 1,
-                        "title": "Drive from Dehradun to Uttarkashi",
-                        "description": "Begin your journey with a scenic drive from Dehradun to Uttarkashi (3,800 ft), a 6-7 hour journey through winding mountain roads following the Bhagirathi River. Uttarkashi is a significant pilgrimage town and gateway to many Himalayan treks. Overnight in a guesthouse with an evening briefing about the trek ahead.",
-                        "distance": 170,
-                        "elevation_gain": 1760,
-                        "elevation_loss": 0,
-                        "current_elevation": 3800
-                    },
-                    {
-                        "day": 2,
-                        "title": "Drive from Uttarkashi to Bhatwari and trek to Jhala",
-                        "description": "After breakfast, drive to Bhatwari (4,300 ft) and begin your trek to Jhala village (6,400 ft). The trail passes through dense mixed forests and small mountain settlements. The Bhagirathi River remains your constant companion as you ascend gradually. Reach Jhala by late afternoon and camp near this traditional Garhwali village with views of distant snow peaks.",
-                        "distance": 8,
-                        "elevation_gain": 2100,
-                        "elevation_loss": 0,
-                        "current_elevation": 6400
-                    },
-                    {
-                        "day": 3,
-                        "title": "Trek from Jhala to Kyarkoti",
-                        "description": "Today's trek involves a steady climb through oak and rhododendron forests. Cross several small streams and wooden bridges along the way. As you gain altitude, notice the changing forest composition and expanding mountain vistas. Kyarkoti (8,700 ft) is a beautiful meadow surrounded by forests with a small temple nearby. Set up camp with views of the Gangotri range in the distance.",
-                        "distance": 9,
-                        "elevation_gain": 2300,
-                        "elevation_loss": 0,
-                        "current_elevation": 8700
-                    },
-                    {
-                        "day": 4,
-                        "title": "Trek from Kyarkoti to Bharadsar Bugyal",
-                        "description": "The trail continues through dense forests before opening up to the vast expanse of Bharadsar Bugyal (11,500 ft), a spectacular high-altitude meadow. During summer months, these meadows are carpeted with wildflowers and serve as grazing grounds for local shepherds. The panoramic views expand with every step, revealing numerous Himalayan peaks. Camp amidst this pristine meadow with stunning sunset views.",
-                        "distance": 7,
-                        "elevation_gain": 2800,
-                        "elevation_loss": 0,
-                        "current_elevation": 11500
-                    },
-                    {
-                        "day": 5,
-                        "title": "Acclimatization day at Bharadsar Bugyal",
-                        "description": "Spend the day acclimatizing to the higher altitude and exploring the vast Bharadsar Bugyal. Take short hikes to nearby ridges for better views of surrounding peaks including Bandarpunch, Swargarohini, and the Gangotri range. This is an excellent opportunity for photography and to observe the unique alpine flora. Return to camp for overnight stay.",
-                        "distance": 5,
-                        "elevation_gain": 500,
-                        "elevation_loss": 500,
-                        "current_elevation": 11500
-                    },
-                    {
-                        "day": 6,
-                        "title": "Trek from Bharadsar Bugyal to Bharadsar Lake",
-                        "description": "Trek to the pristine Bharadsar Lake (13,750 ft), the highlight of the journey. The trail becomes steeper and the vegetation gradually thins out. Cross rocky terrain and moraine fields before reaching the lake, which sits in a glacial basin surrounded by towering peaks. The emerald-blue waters perfectly reflect the surrounding mountains. Camp near the lake shore for an unforgettable night under the stars.",
-                        "distance": 6,
-                        "elevation_gain": 2250,
-                        "elevation_loss": 0,
-                        "current_elevation": 13750
-                    },
-                    {
-                        "day": 7,
-                        "title": "Exploration day at Bharadsar Lake",
-                        "description": "Full day to explore the lake and surrounding areas. Hike to nearby ridges for panoramic views of the entire region. The lake changes colors throughout the day as the sunlight shifts, creating magical reflections. According to local legends, the lake is sacred and has mystical properties. Spend time absorbing the tranquil atmosphere before returning to camp for another night by the lake.",
-                        "distance": 4,
-                        "elevation_gain": 600,
-                        "elevation_loss": 600,
-                        "current_elevation": 13750
-                    },
-                    {
-                        "day": 8,
-                        "title": "Trek from Bharadsar Lake to Kyarkoti",
-                        "description": "Begin the descent, retracing your steps back to Kyarkoti. The downhill trek offers different perspectives of the landscapes you climbed through. The descent is easier physically but requires careful footing on loose rocks and scree. Reach Kyarkoti by afternoon and set up camp. Celebrate with a bonfire under the starlit sky.",
-                        "distance": 10,
-                        "elevation_gain": 0,
-                        "elevation_loss": 5050,
-                        "current_elevation": 8700
-                    },
-                    {
-                        "day": 9,
-                        "title": "Trek from Kyarkoti to Jhala",
-                        "description": "Continue the descent to Jhala village through forests now familiar from your ascent. The warmer temperatures and richer oxygen at lower altitudes provide renewed energy. Reach Jhala by afternoon and spend time interacting with the villagers, learning about their traditional lifestyle that has remained largely unchanged for generations. Overnight in tents.",
-                        "distance": 9,
-                        "elevation_gain": 0,
-                        "elevation_loss": 2300,
-                        "current_elevation": 6400
-                    },
-                    {
-                        "day": 10,
-                        "title": "Trek from Jhala to Bhatwari and drive to Dehradun",
-                        "description": "Final day of trekking back to Bhatwari. After reaching Bhatwari, board vehicles for the return journey to Dehradun. The long drive provides time to reflect on the trek and the pristine beauty of Bharadsar Lake. Arrive in Dehradun by evening, marking the end of a memorable Himalayan adventure.",
-                        "distance": 178,
-                        "elevation_gain": 0,
-                        "elevation_loss": 4360,
-                        "current_elevation": 2200
-                    }
-                ]
-            },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:baraadsar-lake-trek"
             ]
         },
         {
@@ -1532,8 +1377,9 @@
                 "Summer",
                 "Autumn"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -1573,139 +1419,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
-            ]
-        },
-        {
-            "title": "Bharadsar Lake Trek",
-            "uid": "baradar-lake-trek",
-            "description": "The Bharadsar Lake Trek is a hidden gem in the Indian Himalayas, offering a perfect blend of adventure and tranquility. The trek takes you through ancient forests, charming villages, and pristine alpine lakes. The highlight is the Bharadsar Lake, which reflects the surrounding peaks, creating a mesmerizing sight. This trek is ideal for those seeking solitude and a deeper connection with nature.",
-            "elevation": 13750,
-            "duration": 10,
-            "difficulty": [
-                "moderate",
-                "difficult"
-            ],
-            "location": "Uttarakhand",
-            "distance": 61,
-            "tags": [],
-            "type": ["trek"],
-            "image": "",
-            "bestTimeToTarget": [
-                "June",
-                "July",
-                "August",
-                "September"
-            ],
-            "itinerary": {
-                "start": "Dehradun",
-                "end": "Dehradun",
-                "stops": [
-                    {
-                        "day": 1,
-                        "title": "Drive from Dehradun to Uttarkashi",
-                        "description": "Begin your journey with a scenic drive from Dehradun to Uttarkashi (3,800 ft), a 6-7 hour journey through winding mountain roads following the Bhagirathi River. Uttarkashi is a significant pilgrimage town and gateway to many Himalayan treks. Overnight in a guesthouse with an evening briefing about the trek ahead.",
-                        "distance": 170,
-                        "elevation_gain": 1760,
-                        "elevation_loss": 0,
-                        "current_elevation": 3800
-                    },
-                    {
-                        "day": 2,
-                        "title": "Drive from Uttarkashi to Bhatwari and trek to Jhala",
-                        "description": "After breakfast, drive to Bhatwari (4,300 ft) and begin your trek to Jhala village (6,400 ft). The trail passes through dense mixed forests and small mountain settlements. The Bhagirathi River remains your constant companion as you ascend gradually. Reach Jhala by late afternoon and camp near this traditional Garhwali village with views of distant snow peaks.",
-                        "distance": 8,
-                        "elevation_gain": 2100,
-                        "elevation_loss": 0,
-                        "current_elevation": 6400
-                    },
-                    {
-                        "day": 3,
-                        "title": "Trek from Jhala to Kyarkoti",
-                        "description": "Today's trek involves a steady climb through oak and rhododendron forests. Cross several small streams and wooden bridges along the way. As you gain altitude, notice the changing forest composition and expanding mountain vistas. Kyarkoti (8,700 ft) is a beautiful meadow surrounded by forests with a small temple nearby. Set up camp with views of the Gangotri range in the distance.",
-                        "distance": 9,
-                        "elevation_gain": 2300,
-                        "elevation_loss": 0,
-                        "current_elevation": 8700
-                    },
-                    {
-                        "day": 4,
-                        "title": "Trek from Kyarkoti to Bharadsar Bugyal",
-                        "description": "The trail continues through dense forests before opening up to the vast expanse of Bharadsar Bugyal (11,500 ft), a spectacular high-altitude meadow. During summer months, these meadows are carpeted with wildflowers and serve as grazing grounds for local shepherds. The panoramic views expand with every step, revealing numerous Himalayan peaks. Camp amidst this pristine meadow with stunning sunset views.",
-                        "distance": 7,
-                        "elevation_gain": 2800,
-                        "elevation_loss": 0,
-                        "current_elevation": 11500
-                    },
-                    {
-                        "day": 5,
-                        "title": "Acclimatization day at Bharadsar Bugyal",
-                        "description": "Spend the day acclimatizing to the higher altitude and exploring the vast Bharadsar Bugyal. Take short hikes to nearby ridges for better views of surrounding peaks including Bandarpunch, Swargarohini, and the Gangotri range. This is an excellent opportunity for photography and to observe the unique alpine flora. Return to camp for overnight stay.",
-                        "distance": 5,
-                        "elevation_gain": 500,
-                        "elevation_loss": 500,
-                        "current_elevation": 11500
-                    },
-                    {
-                        "day": 6,
-                        "title": "Trek from Bharadsar Bugyal to Bharadsar Lake",
-                        "description": "Trek to the pristine Bharadsar Lake (13,750 ft), the highlight of the journey. The trail becomes steeper and the vegetation gradually thins out. Cross rocky terrain and moraine fields before reaching the lake, which sits in a glacial basin surrounded by towering peaks. The emerald-blue waters perfectly reflect the surrounding mountains. Camp near the lake shore for an unforgettable night under the stars.",
-                        "distance": 6,
-                        "elevation_gain": 2250,
-                        "elevation_loss": 0,
-                        "current_elevation": 13750
-                    },
-                    {
-                        "day": 7,
-                        "title": "Exploration day at Bharadsar Lake",
-                        "description": "Full day to explore the lake and surrounding areas. Hike to nearby ridges for panoramic views of the entire region. The lake changes colors throughout the day as the sunlight shifts, creating magical reflections. According to local legends, the lake is sacred and has mystical properties. Spend time absorbing the tranquil atmosphere before returning to camp for another night by the lake.",
-                        "distance": 4,
-                        "elevation_gain": 600,
-                        "elevation_loss": 600,
-                        "current_elevation": 13750
-                    },
-                    {
-                        "day": 8,
-                        "title": "Trek from Bharadsar Lake to Kyarkoti",
-                        "description": "Begin the descent, retracing your steps back to Kyarkoti. The downhill trek offers different perspectives of the landscapes you climbed through. The descent is easier physically but requires careful footing on loose rocks and scree. Reach Kyarkoti by afternoon and set up camp. Celebrate with a bonfire under the starlit sky.",
-                        "distance": 10,
-                        "elevation_gain": 0,
-                        "elevation_loss": 5050,
-                        "current_elevation": 8700
-                    },
-                    {
-                        "day": 9,
-                        "title": "Trek from Kyarkoti to Jhala",
-                        "description": "Continue the descent to Jhala village through forests now familiar from your ascent. The warmer temperatures and richer oxygen at lower altitudes provide renewed energy. Reach Jhala by afternoon and spend time interacting with the villagers, learning about their traditional lifestyle that has remained largely unchanged for generations. Overnight in tents.",
-                        "distance": 9,
-                        "elevation_gain": 0,
-                        "elevation_loss": 2300,
-                        "current_elevation": 6400
-                    },
-                    {
-                        "day": 10,
-                        "title": "Trek from Jhala to Bhatwari and drive to Dehradun",
-                        "description": "Final day of trekking back to Bhatwari. After reaching Bhatwari, board vehicles for the return journey to Dehradun. The long drive provides time to reflect on the trek and the pristine beauty of Bharadsar Lake. Arrive in Dehradun by evening, marking the end of a memorable Himalayan adventure.",
-                        "distance": 178,
-                        "elevation_gain": 0,
-                        "elevation_loss": 4360,
-                        "current_elevation": 2040
-                    }
-                ]
-            },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:beas-kund-trek",
+                "indiahikes:beas-kund",
+                "trek-the-himalayas:beas-kund-trek"
             ]
         },
         {
@@ -1731,8 +1448,9 @@
                 "October",
                 "September"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -1782,13 +1500,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:bhrigu-lake-trek",
+                "indiahikes:bhrigu-lake",
+                "trek-the-himalayas:bhrigu-lake-trek"
             ]
         },
         {
@@ -1811,8 +1526,9 @@
                 "June",
                 "forests of manali"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -1860,13 +1576,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:bijli-mahadev-trek"
             ]
         },
         {
@@ -1882,8 +1593,9 @@
             "location": "Jammu and Kashmir",
             "distance": 45,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -1958,120 +1670,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
-            ]
-        },
-        {
-            "title": "Bodpathri Trek",
-            "uid": "bodpathri-meadows-trek",
-            "description": "Bodpathri Meadows Trek in Jammu and Kashmir is a hidden gem, taking trekkers through vast alpine meadows, pristine lakes, and remote valleys. The route is dotted with wildflowers during the monsoon and offers solitude amidst breathtaking Himalayan scenery. This trek is perfect for those looking to explore the untouched beauty of Kashmir.",
-            "elevation": 13060,
-            "duration": 7,
-            "difficulty": [
-                "moderate",
-                "difficult"
-            ],
-            "location": "Jammu and Kashmir",
-            "distance": 45,
-            "tags": [
-                "Jammu and Kashmir",
-                "July",
-                "August",
-                "Monsoon (Jul, Aug, Mid-Sep)",
-                "Monsoon",
-                "Moderate-Difficult",
-                "September"
-            ],
-            "type": ["trek"],
-            "image": "",
-            "bestTimeToTarget": [
-                "July",
-                "August",
-                "September"
-            ],
-            "itinerary": {
-                "start": "Srinagar",
-                "end": "Srinagar",
-                "stops": [
-                    {
-                        "day": 1,
-                        "title": "Srinagar to Tangmarg",
-                        "description": "Begin your journey with a scenic drive from Srinagar (5,200 ft) to Tangmarg (7,500 ft), a quaint hill station at the base of Gulmarg. The 2-hour drive offers beautiful views of the Kashmir Valley with its apple orchards and saffron fields. Check into a local guesthouse in Tangmarg and spend the evening acclimatizing to the altitude.",
-                        "distance": 40,
-                        "elevation_gain": 2300,
-                        "elevation_loss": 0,
-                        "current_elevation": 7500
-                    },
-                    {
-                        "day": 2,
-                        "title": "Tangmarg to Drung Valley",
-                        "description": "Start your trek from Tangmarg to Drung Valley (9,200 ft). The trail passes through dense coniferous forests, with occasional glimpses of distant snow-capped peaks. Cross several small streams and meadows before reaching the serene Drung Valley. Set up camp near a clear mountain stream with views of the surrounding mountains.",
-                        "distance": 8,
-                        "elevation_gain": 1700,
-                        "elevation_loss": 0,
-                        "current_elevation": 9200
-                    },
-                    {
-                        "day": 3,
-                        "title": "Drung Valley to Bodpathri Base",
-                        "description": "Trek from Drung Valley to Bodpathri Base (11,000 ft). The trail climbs steadily through alpine meadows abundant with wildflowers during summer. The views become increasingly panoramic as you gain altitude, with the Pir Panjal range dominating the horizon. Reach Bodpathri Base by afternoon and set up camp in this picturesque location.",
-                        "distance": 6,
-                        "elevation_gain": 1800,
-                        "elevation_loss": 0,
-                        "current_elevation": 11000
-                    },
-                    {
-                        "day": 4,
-                        "title": "Bodpathri Base to Bodpathri Meadows",
-                        "description": "Trek to the stunning Bodpathri Meadows (13,060 ft), one of Kashmir's best-kept secrets. The trail traverses gentle slopes covered with alpine flowers and offers breathtaking views of surrounding peaks. The vast meadows of Bodpathri are surrounded by snow-capped mountains, creating a magical landscape. Explore the area and return to the base camp.",
-                        "distance": 7,
-                        "elevation_gain": 2060,
-                        "elevation_loss": 2060,
-                        "current_elevation": 11000
-                    },
-                    {
-                        "day": 5,
-                        "title": "Bodpathri Base to Doodhpathri",
-                        "description": "Trek from Bodpathri Base to Doodhpathri (8,900 ft), another beautiful meadow known for its milky white streams (hence the name 'Doodh' meaning milk). The trail descends through forests and crosses several mountain streams. Doodhpathri is a bowl-shaped valley surrounded by snow-capped mountains with lush green meadows. Camp at this picturesque location.",
-                        "distance": 9,
-                        "elevation_gain": 0,
-                        "elevation_loss": 2100,
-                        "current_elevation": 8900
-                    },
-                    {
-                        "day": 6,
-                        "title": "Doodhpathri to Yusmarg",
-                        "description": "Trek from Doodhpathri to Yusmarg (7,900 ft), another beautiful meadow destination in Kashmir. The trail passes through pine forests and offers views of the Pir Panjal range. Yusmarg is known for its grassy meadows, dense forests, and a peaceful environment. Stay in a guesthouse or camp at this tourist destination.",
-                        "distance": 7,
-                        "elevation_gain": 0,
-                        "elevation_loss": 1000,
-                        "current_elevation": 7900
-                    },
-                    {
-                        "day": 7,
-                        "title": "Yusmarg to Srinagar",
-                        "description": "After breakfast, drive back to Srinagar (approximately 2 hours). The drive passes through rural Kashmir, offering glimpses into the local lifestyle. Arrive in Srinagar by early afternoon, concluding this off-the-beaten-path trek through Kashmir's hidden meadows.",
-                        "distance": 50,
-                        "elevation_gain": 0,
-                        "elevation_loss": 2700,
-                        "current_elevation": 5200
-                    }
-                ]
-            },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Borasu Pass Trek",
@@ -2086,8 +1685,9 @@
             "location": "Uttarakhand",
             "distance": 63,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -2163,19 +1763,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:borasu-pass-trek"
             ]
         },
         {
@@ -2191,8 +1780,9 @@
             "location": "Uttarakhand",
             "distance": 30,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "December",
                 "January",
@@ -2263,31 +1853,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:brahmatal-trek",
+                "indiahikes:brahmatal-trek",
+                "trek-the-himalayas:brahmatal-trek"
             ]
         },
         {
@@ -2308,8 +1877,9 @@
                 "Summer (May, Jun)",
                 "may"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June"
@@ -2383,13 +1953,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:brammah-valley-trek"
             ]
         },
         {
@@ -2415,8 +1980,9 @@
                 "Autumn (Mid-Sep, Oct, Nov)",
                 "Autumn"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -2502,13 +2068,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:buran-ghati-trek",
+                "indiahikes:buran-ghati",
+                "trek-the-himalayas:buran-ghati-pass-trek"
             ]
         },
         {
@@ -2523,8 +2086,9 @@
             "location": "Himachal Pradesh",
             "distance": 22,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -2609,19 +2173,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:chandrakhani-pass-trek",
+                "indiahikes:chandrakhani-pass-trek",
+                "trek-the-himalayas:chandrakhani-pass-trek"
             ]
         },
         {
@@ -2637,8 +2192,9 @@
             "location": "Uttarakhand",
             "distance": 30,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "December",
                 "January",
@@ -2701,13 +2257,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:chopta-chandrashila-deoria-tal-trek"
             ]
         },
         {
@@ -2731,8 +2282,9 @@
                 "Kanchenjunga",
                 "Rhododendrons"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "April",
                 "October"
@@ -2833,13 +2385,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:dafeybhir-pass"
             ]
         },
         {
@@ -2877,8 +2424,9 @@
                 "Autumn",
                 "Spring (Mar, Apr)"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -2951,19 +2499,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:dayara-bugyal-trek",
+                "indiahikes:dayara-bugyal-trek",
+                "trek-the-himalayas:dayara-bugyal-trek"
             ]
         },
         {
@@ -2978,8 +2517,9 @@
             "location": "Himachal Pradesh",
             "distance": 37,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -3046,171 +2586,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
-        },
-        {
-            "title": "Deo Tibba Peak Expedition",
-            "uid": "deo-tibba-expedition",
-            "description": "The Deo Tibba Peak Expedition is a challenging and rewarding trek in the Indian Himalayas, taking adventurers to the summit of Deo Tibba Peak at an altitude of 19,700 ft. The trek offers stunning views of the surrounding peaks, glaciers, and valleys, and takes you through a diverse range of landscapes, from lush green meadows and forests to barren high-altitude deserts. Trekkers will also have the opportunity to experience the unique culture and traditions of the local people. This expedition is perfect for experienced trekkers seeking a true wilderness adventure in one of the world's most spectacular mountain ranges.",
-            "elevation": 19700,
-            "duration": 13,
-            "difficulty": [
-                "difficult"
-            ],
-            "location": "Himachal Pradesh",
-            "distance": 42,
-            "tags": [],
-            "type": ["expedition"],
-            "image": "",
-            "bestTimeToTarget": [
-                "May",
-                "June",
-                "September",
-                "October"
-            ],
-            "itinerary": {
-                "start": "Manali",
-                "end": "Manali",
-                "stops": [
-                    {
-                        "day": 1,
-                        "title": "Arrive in Manali",
-                        "description": "Arrive in Manali (6,725 ft). Meet the expedition team, attend a briefing session, and check equipment. Overnight in hotel.",
-                        "distance": 0,
-                        "elevation_gain": 0,
-                        "elevation_loss": 0,
-                        "current_elevation": 6725
-                    },
-                    {
-                        "day": 2,
-                        "title": "Drive from Manali to Khanol and trek to Chikka",
-                        "description": "Drive to Khanol (8,200 ft) and begin trekking through forests and meadows to Chikka (10,500 ft). Camp beside the river.",
-                        "distance": 10,
-                        "elevation_gain": 2300,
-                        "elevation_loss": 0,
-                        "current_elevation": 10500
-                    },
-                    {
-                        "day": 3,
-                        "title": "Chikka to Seri",
-                        "description": "Trek from Chikka to Seri (12,800 ft), a beautiful meadow. The trail passes through boulder fields and rhododendron thickets. Camp at Seri.",
-                        "distance": 7,
-                        "elevation_gain": 2300,
-                        "elevation_loss": 0,
-                        "current_elevation": 12800
-                    },
-                    {
-                        "day": 4,
-                        "title": "Seri to Deo Tibba Base Camp",
-                        "description": "Ascend from Seri to Deo Tibba Base Camp (14,698 ft), crossing moraines and streams. Set up base camp with views of Deo Tibba and Indrasan.",
-                        "distance": 6,
-                        "elevation_gain": 1898,
-                        "elevation_loss": 0,
-                        "current_elevation": 14698
-                    },
-                    {
-                        "day": 5,
-                        "title": "Rest and acclimatization at Base Camp",
-                        "description": "Acclimatization day at Base Camp. Short hikes to higher elevations, technical training, and equipment checks. Prepare for higher camps.",
-                        "distance": 3,
-                        "elevation_gain": 500,
-                        "elevation_loss": 500,
-                        "current_elevation": 14698
-                    },
-                    {
-                        "day": 6,
-                        "title": "Load ferry to Camp 1",
-                        "description": "Carry loads and establish Camp 1 (16,400 ft) on the glacier. Return to Base Camp for overnight. This aids acclimatization.",
-                        "distance": 6,
-                        "elevation_gain": 1702,
-                        "elevation_loss": 1702,
-                        "current_elevation": 14698
-                    },
-                    {
-                        "day": 7,
-                        "title": "Move to Camp 1",
-                        "description": "Ascend to Camp 1 with remaining gear. Set up camp on the glacier. Rest and acclimatize.",
-                        "distance": 3,
-                        "elevation_gain": 1702,
-                        "elevation_loss": 0,
-                        "current_elevation": 16400
-                    },
-                    {
-                        "day": 8,
-                        "title": "Load ferry and establish Summit Camp",
-                        "description": "Carry loads to Summit Camp (17,700 ft), navigating crevasses and snow slopes. Return to Camp 1 for overnight.",
-                        "distance": 4,
-                        "elevation_gain": 1300,
-                        "elevation_loss": 1300,
-                        "current_elevation": 16400
-                    },
-                    {
-                        "day": 9,
-                        "title": "Move to Summit Camp",
-                        "description": "Ascend to Summit Camp with all gear. Set up camp and rest. Final preparations for summit push.",
-                        "distance": 2,
-                        "elevation_gain": 1300,
-                        "elevation_loss": 0,
-                        "current_elevation": 17700
-                    },
-                    {
-                        "day": 10,
-                        "title": "Rest and acclimatization at Summit Camp",
-                        "description": "Rest day at Summit Camp. Review summit strategy, check weather, and practice technical skills. Hydrate and conserve energy.",
-                        "distance": 1,
-                        "elevation_gain": 200,
-                        "elevation_loss": 200,
-                        "current_elevation": 17700
-                    },
-                    {
-                        "day": 11,
-                        "title": "Summit Attempt (Deo Tibba Peak, 19,700 ft)",
-                        "description": "Pre-dawn start for the summit push. Climb steep snow and ice slopes to reach Deo Tibba summit (19,700 ft). Enjoy panoramic views of the Pir Panjal and Dhauladhar ranges. Descend to Summit Camp.",
-                        "distance": 6,
-                        "elevation_gain": 2000,
-                        "elevation_loss": 2000,
-                        "current_elevation": 17700
-                    },
-                    {
-                        "day": 12,
-                        "title": "Contingency day for summit",
-                        "description": "Buffer day for summit attempt in case of bad weather or other delays. If summit is successful, begin descent to Base Camp.",
-                        "distance": 0,
-                        "elevation_gain": 0,
-                        "elevation_loss": 0,
-                        "current_elevation": 17700
-                    },
-                    {
-                        "day": 13,
-                        "title": "Descend to Base Camp and trek to Khanol, drive to Manali",
-                        "description": "Descend from Summit Camp to Base Camp, pack up, and trek down to Khanol. Board vehicles for the drive back to Manali. Expedition ends.",
-                        "distance": 15,
-                        "elevation_gain": 0,
-                        "elevation_loss": 10975,
-                        "current_elevation": 6725
-                    }
-                ]
-            },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:deo-tibba-base-camp-trek"
             ]
         },
         {
@@ -3226,8 +2603,9 @@
             "location": "Uttarakhand",
             "distance": 5,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -3261,13 +2639,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:deoban",
+                "trek-the-himalayas:deoban-trek"
             ]
         },
         {
@@ -3303,8 +2677,9 @@
                 "December",
                 "Autumn Trek"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "January",
                 "February",
@@ -3377,13 +2752,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:deoriatal-chandrashila-trek"
             ]
         },
         {
@@ -3398,8 +2768,9 @@
             "location": "Uttarakhand",
             "distance": 36,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -3484,13 +2855,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:dev-kyara-trek"
             ]
         },
         {
@@ -3505,8 +2871,9 @@
             "location": "Uttarakhand",
             "distance": 75,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -3609,14 +2976,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Dodital Darwa Pass Trek",
@@ -3631,8 +2991,9 @@
             "location": "Uttarakhand",
             "distance": 40,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -3708,13 +3069,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:dodital-darwa-pass-trek"
             ]
         },
         {
@@ -3730,8 +3086,9 @@
             "location": "Jammu and Kashmir",
             "distance": 49,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -3806,13 +3163,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:bodpathri-trek",
+                "trek-the-himalayas:doodhpathri-Trek"
             ]
         },
         {
@@ -3827,8 +3180,9 @@
             "location": "Ladakh",
             "distance": 49,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -3931,13 +3285,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:dzo-jongo-trek-ladakh",
+                "trek-the-himalayas:dzo-jongo-peak"
             ]
         },
         {
@@ -3961,8 +3311,9 @@
                 "Autumn",
                 "Nepal"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -4084,13 +3435,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:everest-base-camp-trek",
+                "indiahikes:everest-base-camp-trek-nepal",
+                "trek-the-himalayas:everest-base-camp-trek"
             ]
         },
         {
@@ -4120,8 +3468,9 @@
                 "Autumn",
                 "Nepal"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -4271,13 +3620,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:everest-base-camp-gokyo-ri-trek",
+                "indiahikes:everest-base-camp-via-gokyo-ri",
+                "trek-the-himalayas:everest-base-camp-via-gokyo-ri"
             ]
         },
         {
@@ -4290,10 +3636,11 @@
                 "difficult"
             ],
             "location": "Himachal Pradesh",
-            "distance": 0,
+            "distance": 34,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -4387,19 +3734,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:friendship-peak-expedition",
+                "trek-the-himalayas:friendship-peak-expedition"
             ]
         },
         {
@@ -4413,7 +3750,7 @@
                 "difficult"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 46,
             "tags": [
                 "June",
                 "Summer (May, Jun)",
@@ -4423,8 +3760,9 @@
                 "Autumn (Mid-Sep, Oct, Nov)",
                 "Autumn"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -4510,13 +3848,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:gaumukh-tapovan-trek",
+                "indiahikes:gaumukh-tapovan",
+                "trek-the-himalayas:gaumukh-tapovan-trek"
             ]
         },
         {
@@ -4530,7 +3865,7 @@
                 "difficult"
             ],
             "location": "Georgia",
-            "distance": 0,
+            "distance": null,
             "tags": [
                 "July",
                 "Monsoon",
@@ -4542,8 +3877,9 @@
                 "Summer",
                 "Autumn"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -4618,13 +3954,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:atsunta-pass-trek-omalo-shatili-georgia"
             ]
         },
         {
@@ -4639,8 +3970,9 @@
             "location": "Himachal Pradesh",
             "distance": 28,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -4698,13 +4030,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:ghepan-ghat-lake-trek",
+                "indiahikes:ghepan-lake"
             ]
         },
         {
@@ -4718,7 +4046,7 @@
                 "difficult"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": null,
             "tags": [
                 "June",
                 "Uttarakhand",
@@ -4728,8 +4056,9 @@
                 "Summer",
                 "Autumn"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "September",
@@ -4813,13 +4142,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:gidara-bugyal"
             ]
         },
         {
@@ -4833,7 +4157,7 @@
                 "difficult"
             ],
             "location": "Sikkim",
-            "distance": 0,
+            "distance": 85,
             "tags": [
                 "Samiti Lake",
                 "Kanchenjunga",
@@ -4848,8 +4172,9 @@
                 "Autumn",
                 "Spring (Mar, Apr)"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -4955,13 +4280,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:goechala-trek",
+                "indiahikes:goechala",
+                "trek-the-himalayas:goechala-trek"
             ]
         },
         {
@@ -4976,8 +4298,9 @@
             "location": "Jammu and Kashmir",
             "distance": 38,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -5043,19 +4366,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:gurez-valley-trek"
             ]
         },
         {
@@ -5068,7 +4380,7 @@
                 "moderate"
             ],
             "location": "Himachal Pradesh",
-            "distance": 0,
+            "distance": 24,
             "tags": [
                 "Manali",
                 "July",
@@ -5084,8 +4396,9 @@
                 "October",
                 "September"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -5143,13 +4456,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:hampta-pass",
+                "trek-the-himalayas:hampta-pass-trek"
             ]
         },
         {
@@ -5165,8 +4474,9 @@
             "location": "Uttarakhand",
             "distance": 50,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -5244,13 +4554,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:har-ki-dun-trek",
+                "indiahikes:har-ki-dun",
+                "trek-the-himalayas:har-ki-dun-trek"
             ]
         },
         {
@@ -5265,8 +4572,9 @@
             "location": "Himachal Pradesh",
             "distance": 45,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -5351,13 +4659,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:kalihani-pass-trek"
             ]
         },
         {
@@ -5372,8 +4675,9 @@
             "location": "Uttarakhand",
             "distance": 99,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -5503,13 +4807,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:kalindi-khal-trek"
             ]
         },
         {
@@ -5522,10 +4821,11 @@
                 "difficult"
             ],
             "location": "Himachal Pradesh",
-            "distance": 0,
+            "distance": 27,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -5601,13 +4901,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:kanamo-peak-trek",
+                "trek-the-himalayas:kanamo-peak"
             ]
         },
         {
@@ -5623,8 +4919,9 @@
             "location": "Ladakh",
             "distance": 78,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -5736,13 +5033,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:kang-yatse-ii-trek",
+                "trek-the-himalayas:kang-yatse-ii"
             ]
         },
         {
@@ -5756,10 +5049,11 @@
                 "moderate"
             ],
             "location": "Himachal Pradesh",
-            "distance": 0,
+            "distance": 26,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -5801,13 +5095,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:kareri-lake-trek"
             ]
         },
         {
@@ -5821,7 +5110,7 @@
                 "difficult"
             ],
             "location": "Jammu and Kashmir",
-            "distance": 0,
+            "distance": 69,
             "tags": [
                 "Jammu and Kashmir",
                 "July",
@@ -5832,8 +5121,9 @@
                 "September",
                 "September "
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -5917,13 +5207,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:kashmir-great-lakes-trek",
+                "indiahikes:kashmir-great-lakes",
+                "trek-the-himalayas:kashmir-great-lakes-trek"
             ]
         },
         {
@@ -5936,10 +5223,11 @@
                 "difficult"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 38,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -6015,13 +5303,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:kedar-taal-trek",
+                "indiahikes:kedartal",
+                "trek-the-himalayas:kedar-tal-trek"
             ]
         },
         {
@@ -6037,8 +5322,9 @@
             "location": "Uttarakhand",
             "distance": 23,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "December",
                 "January",
@@ -6109,31 +5395,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:kedarkantha-trek",
+                "indiahikes:kedarkantha-trek",
+                "trek-the-himalayas:kedarkantha-trek"
             ]
         },
         {
@@ -6147,7 +5412,7 @@
                 "difficult"
             ],
             "location": "Nepal",
-            "distance": 0,
+            "distance": 50,
             "tags": [
                 "Macchapucchare",
                 "Kathmandu",
@@ -6166,8 +5431,9 @@
                 "Mt Fishtail",
                 "Spring (Mar, Apr)"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -6262,13 +5528,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:khopra-ridge-trek-nepal",
+                "indiahikes:khopra-ridge-khayar-lake",
+                "trek-the-himalayas:KhopraRidge"
             ]
         },
         {
@@ -6282,10 +5545,11 @@
                 "difficult"
             ],
             "location": "Tanzania",
-            "distance": 0,
+            "distance": 64,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "January",
                 "February",
@@ -6382,13 +5646,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:mount-kilimanjaro-trek",
+                "indiahikes:mount-kilimanjaro-trek",
+                "trek-the-himalayas:mount-kilimanjaro-trek"
             ]
         },
         {
@@ -6401,7 +5662,7 @@
                 "moderate"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 30,
             "tags": [
                 "February",
                 "Beginner",
@@ -6424,8 +5685,9 @@
                 "Spring (Mar, Apr)",
                 "Autumn Trek"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "February",
                 "March",
@@ -6497,13 +5759,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:kuari-pass-trek",
+                "indiahikes:kuari-pass",
+                "trek-the-himalayas:kuari-pass-trek"
             ]
         },
         {
@@ -6519,8 +5778,9 @@
             "location": "Jammu and Kashmir",
             "distance": 16,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -6568,14 +5828,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Markha Valley Trek",
@@ -6590,8 +5843,9 @@
             "location": "Ladakh",
             "distance": 67,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -6658,25 +5912,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:markha-valley-trek",
+                "trek-the-himalayas:markha-valley-trek"
             ]
         },
         {
@@ -6691,8 +5929,9 @@
             "location": "Ladakh",
             "distance": 34,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -6795,14 +6034,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Mera Peak Expedition",
@@ -6814,10 +6046,11 @@
                 "challenging"
             ],
             "location": "Nepal",
-            "distance": 0,
+            "distance": 96,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -6958,13 +6191,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:Mera-Peak-Expedition"
             ]
         },
         {
@@ -6979,8 +6207,9 @@
             "location": "Himachal Pradesh",
             "distance": 60,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -7064,13 +6293,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:miyar-valley-trek",
+                "indiahikes:miyar-valley-trek"
             ]
         },
         {
@@ -7083,7 +6308,7 @@
                 "difficult"
             ],
             "location": "Bali",
-            "distance": 0,
+            "distance": null,
             "tags": [
                 "Lombok",
                 "August",
@@ -7094,8 +6319,9 @@
                 "Indonesia",
                 "September"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -7144,13 +6370,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:mount-rinjani-trek"
             ]
         },
         {
@@ -7165,8 +6386,9 @@
             "location": "Uttarakhand",
             "distance": 72,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -7341,13 +6563,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:black-peak-expedition",
+                "trek-the-himalayas:black-peak-expedition"
             ]
         },
         {
@@ -7362,8 +6580,9 @@
             "location": "Himachal Pradesh",
             "distance": 43,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -7520,13 +6739,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:mt-cb-13-and-cb-14-expedition"
             ]
         },
         {
@@ -7541,8 +6755,9 @@
             "location": "Himachal Pradesh",
             "distance": 42,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -7672,13 +6887,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:deo-tibba-peak",
+                "trek-the-himalayas:deo-tibba-expedition"
             ]
         },
         {
@@ -7691,10 +6902,11 @@
                 "difficult"
             ],
             "location": "Himachal Pradesh",
-            "distance": 0,
+            "distance": null,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -7797,14 +7009,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Mt. Nun Peak",
@@ -7818,8 +7023,9 @@
             "location": "Ladakh",
             "distance": 64,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -8039,13 +7245,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:mount-nun-expedition",
+                "trek-the-himalayas:nun-peak-expedition"
             ]
         },
         {
@@ -8058,10 +7260,11 @@
                 "moderate"
             ],
             "location": "Jammu and Kashmir",
-            "distance": 0,
+            "distance": 56,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -8136,25 +7339,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:nafran-valley-trek",
+                "trek-the-himalayas:nafran-valley-trek"
             ]
         },
         {
@@ -8170,8 +7357,9 @@
             "location": "Uttarakhand",
             "distance": 20,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "January",
                 "February",
@@ -8206,19 +7394,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:nag-tibba-trek",
+                "indiahikes:nag-tibba",
+                "trek-the-himalayas:nag-tibba-trek"
             ]
         },
         {
@@ -8234,8 +7413,9 @@
             "location": "Uttarakhand",
             "distance": 103,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -8356,14 +7536,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Pangarchulla Peak Trek",
@@ -8375,10 +7548,11 @@
                 "moderate"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 47,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "April",
@@ -8453,19 +7627,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:pangarchulla-peak-trek",
+                "indiahikes:pangarchulla-peak-trek",
+                "trek-the-himalayas:pangarchulla-peak-trek"
             ]
         },
         {
@@ -8478,10 +7643,11 @@
                 "moderate"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 40,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -8539,13 +7705,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:panwali-kantha"
             ]
         },
         {
@@ -8560,8 +7721,9 @@
             "location": "Himachal Pradesh",
             "distance": 128,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -8682,13 +7844,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:parang-la-trek"
             ]
         },
         {
@@ -8704,8 +7861,9 @@
             "location": "Uttarakhand",
             "distance": 30,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -8772,31 +7930,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:phulara-ridge-trek",
+                "indiahikes:phulara-ridge-trek",
+                "trek-the-himalayas:phulara-ridge-trek"
             ]
         },
         {
@@ -8811,8 +7948,9 @@
             "location": "Himachal Pradesh",
             "distance": 51,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -8896,25 +8034,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:pin-bhaba-pass-trek",
+                "indiahikes:pin-bhaba-pass-trek",
+                "trek-the-himalayas:pin-bhaba-pass-trek"
             ]
         },
         {
@@ -8929,8 +8052,9 @@
             "location": "Himachal Pradesh",
             "distance": 82,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -9050,13 +8174,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:pin-parwati-pass-trek",
+                "trek-the-himalayas:pin-parvati-pass-trek"
             ]
         },
         {
@@ -9072,8 +8192,9 @@
             "location": "Uttarakhand",
             "distance": 50,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -9167,19 +8288,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:pindari-glacier-trek"
             ]
         },
         {
@@ -9193,10 +8303,11 @@
                 "moderate"
             ],
             "location": "Jammu and Kashmir",
-            "distance": 0,
+            "distance": null,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -9262,14 +8373,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Pir Panjal Lakes Trek",
@@ -9284,8 +8388,9 @@
             "location": "Jammu and Kashmir",
             "distance": 48,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -9360,19 +8465,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:pir-panjal-lakes-trek"
             ]
         },
         {
@@ -9385,7 +8479,7 @@
                 "moderate"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 38,
             "tags": [
                 "Treks in kumaon",
                 "June",
@@ -9398,7 +8492,6 @@
                 "Autumn (Mid-Sep, Oct, Nov)",
                 "Uttrakhand"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -9475,13 +8568,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "type": [],
+            "offers": [
+                "indiahikes:ranthan-kharak-trek",
+                "trek-the-himalayas:ranthan-kharak-trek"
             ]
         },
         {
@@ -9495,10 +8585,11 @@
                 "difficult"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 55,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -9592,13 +8683,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:roopkund",
+                "trek-the-himalayas:roopkund-trek"
             ]
         },
         {
@@ -9611,10 +8698,11 @@
                 "difficult"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 50,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -9753,13 +8841,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:rudugaira-peak-expedition"
             ]
         },
         {
@@ -9774,8 +8857,9 @@
             "location": "Ladakh",
             "distance": 106,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -9878,13 +8962,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:rumtse-to-tso-moriri-lake-trek"
             ]
         },
         {
@@ -9898,7 +8977,7 @@
                 "difficult"
             ],
             "location": "Himachal Pradesh",
-            "distance": 0,
+            "distance": 44,
             "tags": [
                 "Himachal Pradesh",
                 "Moderate - Difficult",
@@ -9912,8 +8991,9 @@
                 "Autumn (Mid-Sep, Oct, Nov)",
                 "Autumn"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -9999,13 +9079,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:rupin-pass-trek",
+                "indiahikes:rupin-pass",
+                "trek-the-himalayas:rupin-pass-trek"
             ]
         },
         {
@@ -10018,7 +9095,7 @@
                 "moderate"
             ],
             "location": "Sikkim",
-            "distance": 0,
+            "distance": 81,
             "tags": [
                 "January",
                 "February",
@@ -10038,8 +9115,9 @@
                 "Nepal",
                 "Spring (Mar, Apr)"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "December",
                 "January",
@@ -10121,13 +9199,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:sandakphu-trek",
+                "indiahikes:sandakphu-phalut",
+                "trek-the-himalayas:sandakphu-trek"
             ]
         },
         {
@@ -10143,8 +9218,9 @@
             "location": "Himachal Pradesh",
             "distance": 28,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -10202,19 +9278,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:sar-pass-trek",
+                "trek-the-himalayas:sar-pass-trek"
             ]
         },
         {
@@ -10227,10 +9293,11 @@
                 "moderate"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 40,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -10306,13 +9373,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:Satopanth-Lake-Trek"
             ]
         },
         {
@@ -10325,10 +9387,11 @@
                 "difficult"
             ],
             "location": "Ladakh",
-            "distance": 0,
+            "distance": 40,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -10422,13 +9485,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:stok-kangri-trek"
             ]
         },
         {
@@ -10443,8 +9501,9 @@
             "location": "Ladakh",
             "distance": 52,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "January",
                 "February",
@@ -10537,13 +9596,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:sumda-chey-winter-trek"
             ]
         },
         {
@@ -10556,7 +9610,7 @@
                 "moderate"
             ],
             "location": "Uttarakhand",
-            "distance": 0,
+            "distance": 32,
             "tags": [
                 "snow",
                 "July",
@@ -10575,8 +9629,9 @@
                 "Mountain lover",
                 "March"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "March",
                 "July"
@@ -10632,13 +9687,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:surya-top",
+                "trek-the-himalayas:surya-top-trek"
             ]
         },
         {
@@ -10651,7 +9702,7 @@
                 "moderate"
             ],
             "location": "Jammu and Kashmir",
-            "distance": 0,
+            "distance": 46,
             "tags": [
                 "Jammu and Kashmir",
                 "July",
@@ -10662,8 +9713,9 @@
                 "Rainy",
                 "September"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -10738,13 +9790,10 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:tarsar-marsar-trek",
+                "indiahikes:tarsar-marsar",
+                "trek-the-himalayas:tarsar-marsar-trek"
             ]
         },
         {
@@ -10757,7 +9806,7 @@
                 "moderate"
             ],
             "location": "Jammu and Kashmir",
-            "distance": 0,
+            "distance": null,
             "tags": [
                 "Jammu and Kashmir",
                 "July",
@@ -10775,8 +9824,9 @@
                 "Tulian Lake",
                 "Kashmir Valley"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -10833,13 +9883,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:tulian-lake"
             ]
         },
         {
@@ -10852,10 +9897,11 @@
                 "difficult"
             ],
             "location": "Ladakh",
-            "distance": 0,
+            "distance": 95,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -10985,13 +10031,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "trek-the-himalayas:Twin-Peak-Kang-Yatse-II-Dzo-Jongo-Markha-Velly-Trek"
             ]
         },
         {
@@ -11007,8 +10048,9 @@
             "location": "Uttarakhand",
             "distance": 41,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -11074,19 +10116,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                }
+            "offers": [
+                "indiahikes:valley-of-flowers-trek",
+                "trek-the-himalayas:valley-of-flowers-trek"
             ]
         },
         {
@@ -11101,8 +10133,9 @@
             "location": "Uttarakhand",
             "distance": 63,
             "tags": [],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -11196,13 +10229,8 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:gangotri-tapovan-vasuki-tal-trek"
             ]
         },
         {
@@ -11215,7 +10243,7 @@
                 "difficult"
             ],
             "location": "Jammu and Kashmir",
-            "distance": 0,
+            "distance": 95,
             "tags": [
                 "Jammu and Kashmir",
                 "July",
@@ -11224,8 +10252,9 @@
                 "Monsoon",
                 "Difficult"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August",
@@ -11300,13 +10329,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Indiahikes",
-                    "contact": "",
-                    "website": "https://indiahikes.com",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:warwan-valley-kashmir-trek",
+                "indiahikes:warwan-valley"
             ]
         },
         {
@@ -11319,10 +10344,11 @@
                 "difficult"
             ],
             "location": "Himachal Pradesh",
-            "distance": 0,
+            "distance": 22,
             "tags": [],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -11407,19 +10433,9 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
+            "offers": [
+                "bikat-adventures:yunam-peak-expedition",
+                "trek-the-himalayas:yunam-peak-expedition"
             ]
         },
         {
@@ -11440,8 +10456,9 @@
                 "August",
                 "September"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -11517,20 +10534,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Manimahesh Trek",
@@ -11549,8 +10553,9 @@
                 "August",
                 "September"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -11608,20 +10613,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Rudranath Trek",
@@ -11640,8 +10632,9 @@
                 "September",
                 "October"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "May",
                 "June",
@@ -11699,20 +10692,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Srikhand Mahadev Trek",
@@ -11729,8 +10709,9 @@
                 "July",
                 "August"
             ],
-            "type": ["trek"],
-            "image": "",
+            "type": [
+                "trek"
+            ],
             "bestTimeToTarget": [
                 "July",
                 "August"
@@ -11804,20 +10785,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "UT Kangri Expedition",
@@ -11836,8 +10804,9 @@
                 "August",
                 "September"
             ],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -11931,20 +10900,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "TrekupIndia",
-                    "contact": "",
-                    "website": "https://www.trekupindia.com/",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Panpatia Col Trek",
@@ -11962,8 +10918,9 @@
                 "July",
                 "September"
             ],
-            "type": ["expedition"],
-            "image": "",
+            "type": [
+                "expedition"
+            ],
             "bestTimeToTarget": [
                 "June",
                 "July",
@@ -12092,20 +11049,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Trek The Himalayas",
-                    "contact": "",
-                    "website": "https://trekthehimalayas.com",
-                    "email": ""
-                },
-                {
-                    "name": "Bikat Adventures",
-                    "contact": "",
-                    "website": "https://www.bikatadventures.com/Home/Itinerary",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Mount Everest",
@@ -12132,7 +11076,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May"
@@ -12183,20 +11126,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "K2",
@@ -12222,7 +11152,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "June",
                 "July"
@@ -12303,20 +11232,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Adventure Tours Pakistan",
-                    "website": "https://adventuretourspakistan.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "Karakoram Expeditions",
-                    "website": "https://karakoramexpeditions.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Kangchenjunga",
@@ -12342,7 +11258,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May"
@@ -12393,20 +11308,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Lhotse",
@@ -12431,7 +11333,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May"
@@ -12487,20 +11388,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Makalu",
@@ -12524,7 +11412,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May"
@@ -12575,20 +11462,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Cho Oyu",
@@ -12613,7 +11487,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -12666,20 +11539,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Dhaulagiri",
@@ -12703,7 +11563,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May"
@@ -12754,20 +11613,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Manaslu",
@@ -12791,7 +11637,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -12844,20 +11689,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Nanga Parbat",
@@ -12882,7 +11714,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "June",
                 "July"
@@ -12933,20 +11764,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Adventure Tours Pakistan",
-                    "website": "https://adventuretourspakistan.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "Karakoram Expeditions",
-                    "website": "https://karakoramexpeditions.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Annapurna",
@@ -12970,7 +11788,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May"
@@ -13021,20 +11838,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Seven Summit Treks",
-                    "website": "https://sevensummittreks.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Gasherbrum I (Hidden Peak; K5)",
@@ -13060,7 +11864,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "June",
                 "July"
@@ -13141,20 +11944,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Adventure Tours Pakistan",
-                    "website": "https://adventuretourspakistan.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "Karakoram Expeditions",
-                    "website": "https://karakoramexpeditions.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Broad Peak",
@@ -13180,7 +11970,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "June",
                 "July"
@@ -13261,20 +12050,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Adventure Tours Pakistan",
-                    "website": "https://adventuretourspakistan.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "Karakoram Expeditions",
-                    "website": "https://karakoramexpeditions.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Gasherbrum II (K4)",
@@ -13300,7 +12076,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "June",
                 "July"
@@ -13381,20 +12156,7 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "Adventure Tours Pakistan",
-                    "website": "https://adventuretourspakistan.com",
-                    "contact": "",
-                    "email": ""
-                },
-                {
-                    "name": "Karakoram Expeditions",
-                    "website": "https://karakoramexpeditions.com",
-                    "contact": "",
-                    "email": ""
-                }
-            ]
+            "offers": []
         },
         {
             "title": "Shishapangma",
@@ -13419,7 +12181,6 @@
                 "mountain",
                 "expedition"
             ],
-            "image": "",
             "bestTimeToTarget": [
                 "April",
                 "May",
@@ -13472,13 +12233,1142 @@
                     }
                 ]
             },
-            "organisers": [
-                {
-                    "name": "International Mountain Guides",
-                    "website": "https://mountainguides.com",
-                    "contact": "",
-                    "email": ""
-                }
+            "offers": []
+        },
+        {
+            "title": "Chadar Trek",
+            "uid": "chadar-trek",
+            "description": "The Chadar Trek is a unique and thrilling journey that takes you on the frozen Zanskar River in Ladakh. The trek offers breathtaking views of the surrounding peaks and the stunning ice formations on the river. Trekkers will enjoy walking through ancient monasteries, charming villages, and pristine landscapes. This trek is ideal for those seeking a once-in-a-lifetime adventure in the Himalayas.",
+            "elevation": 11100,
+            "duration": 9,
+            "difficulty": [
+                "moderate"
+            ],
+            "location": "Ladakh",
+            "distance": 61,
+            "tags": [],
+            "type": [],
+            "bestTimeToTarget": [
+                "January",
+                "February"
+            ],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:chadar-trek",
+                "trek-the-himalayas:chadar-trek"
+            ]
+        },
+        {
+            "uid": "basic-kayaking-course-rishikesh",
+            "title": "Basic kayaking Course",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 1115,
+            "duration": 4,
+            "distance": 12,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:basic-kayaking-course-rishikesh"
+            ]
+        },
+        {
+            "uid": "dodital-trek",
+            "title": "Dodital Darwa Pass Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 13615,
+            "duration": 6,
+            "distance": 40,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:dodital-trek"
+            ]
+        },
+        {
+            "uid": "gulabi-kantha-trek",
+            "title": "Gulabi Kantha Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 12418,
+            "duration": 5,
+            "distance": 24,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:gulabi-kantha-trek",
+                "trek-the-himalayas:gulabi-kantha-trek"
+            ]
+        },
+        {
+            "uid": "hampta-pass-chandratal-lake-trek",
+            "title": "Hampta Pass Trek",
+            "description": "",
+            "location": "Himachal Pradesh",
+            "elevation": 13780,
+            "duration": 5,
+            "distance": 35,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:hampta-pass-chandratal-lake-trek"
+            ]
+        },
+        {
+            "uid": "integrated-basic-kayaking-course",
+            "title": "Integrated Basic Kayaking Course",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 1115,
+            "duration": 7,
+            "distance": 40,
+            "difficulty": [
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:integrated-basic-kayaking-course"
+            ]
+        },
+        {
+            "uid": "leh-tso-moriri-cycling-expedition",
+            "title": "Leh Tso Moriri Cycling Expedition",
+            "description": "",
+            "location": "Ladakh",
+            "elevation": 15912,
+            "duration": 9,
+            "distance": 218,
+            "difficulty": [
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:leh-tso-moriri-cycling-expedition"
+            ]
+        },
+        {
+            "uid": "manali-leh-cycle-expedition",
+            "title": "Manali Khardung La Cycle Expedition",
+            "description": "",
+            "location": "Ladakh",
+            "elevation": 18379,
+            "duration": 12,
+            "distance": 561,
+            "difficulty": [
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:manali-leh-cycle-expedition"
+            ]
+        },
+        {
+            "uid": "sach-pass-cycling",
+            "title": "Saach Pass Cycling Expedition",
+            "description": "",
+            "location": "Himachal Pradesh",
+            "elevation": 14403,
+            "duration": 10,
+            "distance": 541,
+            "difficulty": [
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:sach-pass-cycling"
+            ]
+        },
+        {
+            "uid": "spiti-winter-homestay-trail",
+            "title": "Spiti Valley Winter Trail",
+            "description": "",
+            "location": "Himachal Pradesh",
+            "elevation": 15049,
+            "duration": 9,
+            "distance": 30,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:spiti-winter-homestay-trail"
+            ]
+        },
+        {
+            "uid": "guwahati-tawang-bam-la-cycling",
+            "title": "Tawang Bum La Cycling Expedition",
+            "description": "",
+            "location": "Arunachal Pradesh",
+            "elevation": 15190,
+            "duration": 11,
+            "distance": 350,
+            "difficulty": [
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:guwahati-tawang-bam-la-cycling"
+            ]
+        },
+        {
+            "uid": "chopta-chandrashila-trek",
+            "title": "Tungnath Chandrashila Trek (Via Deoria Tal)",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 12139,
+            "duration": 5,
+            "distance": 30,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "bikat-adventures:chopta-chandrashila-trek"
+            ]
+        },
+        {
+            "uid": "aancha-top-trek",
+            "title": "Aancha Top Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 12500,
+            "duration": 6,
+            "distance": 24,
+            "difficulty": [
+                "easy",
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:aancha-top-yamunotri-trek",
+                "trek-the-himalayas:aancha-top-trek"
+            ]
+        },
+        {
+            "uid": "ala-kul-trek-kyrgyzstan",
+            "title": "Ala-Kul Trek - Kyrgyzstan",
+            "description": "",
+            "location": "",
+            "elevation": 12750,
+            "duration": 6,
+            "distance": null,
+            "difficulty": [
+                "moderate",
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:ala-kul-trek-kyrgyzstan"
+            ]
+        },
+        {
+            "uid": "amarkantak-river-trail-madhya-pradesh",
+            "title": "Amarkantak River Trail",
+            "description": "",
+            "location": "",
+            "elevation": 2004,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:amarkantak-river-trail-madhya-pradesh"
+            ]
+        },
+        {
+            "uid": "andaman-coastline-trek",
+            "title": "Andaman Coastline Trek",
+            "description": "",
+            "location": "",
+            "elevation": 1257,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:andaman-coastline-trek"
+            ]
+        },
+        {
+            "uid": "bananthimari-betta-trek",
+            "title": "Bananthimari Betta Trek",
+            "description": "",
+            "location": "",
+            "elevation": 3440,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:bananthimari-betta-trek"
+            ]
+        },
+        {
+            "uid": "benog-tibba-family-trek",
+            "title": "Benog Tibba Family Trek",
+            "description": "",
+            "location": "",
+            "elevation": 7270,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:benog-tibba-family-trek"
+            ]
+        },
+        {
+            "uid": "benog-tibba-trek",
+            "title": "Benog Tibba Trek",
+            "description": "",
+            "location": "",
+            "elevation": 7270,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:benog-tibba-trek"
+            ]
+        },
+        {
+            "uid": "biligundlu-cauvery-river-trek",
+            "title": "Biligundlu Cauvery River Trek",
+            "description": "",
+            "location": "",
+            "elevation": null,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:biligundlu-cauvery-river-trek"
+            ]
+        },
+        {
+            "uid": "chandrabhaga-glaciers-trek",
+            "title": "Chandrabhaga Glaciers Trek",
+            "description": "",
+            "location": "",
+            "elevation": 17340,
+            "duration": 7,
+            "distance": null,
+            "difficulty": [
+                "moderate",
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:chandrabhaga-glaciers-trek"
+            ]
+        },
+        {
+            "uid": "channarayana-durga-weekend-trek",
+            "title": "Channarayana Durga Weekend Trek",
+            "description": "",
+            "location": "",
+            "elevation": 3790,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:channarayana-durga-weekend-trek"
+            ]
+        },
+        {
+            "uid": "chhattisgarh-jungle-trek-guru-ghasi-das-national-park",
+            "title": "Chhattisgarh Jungle Trek",
+            "description": "",
+            "location": "",
+            "elevation": 2820,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:chhattisgarh-jungle-trek-guru-ghasi-das-national-park"
+            ]
+        },
+        {
+            "uid": "chirbatiya-weekend-trek",
+            "title": "Chirbatiya Weekend Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 8402,
+            "duration": 3,
+            "distance": 13,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:chirbatiya-weekend-trek",
+                "trek-the-himalayas:ChirbatiyaWeekendTrek"
+            ]
+        },
+        {
+            "uid": "choharnag-lakes-trek",
+            "title": "Choharnag Lakes Trek",
+            "description": "",
+            "location": "",
+            "elevation": 14070,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:choharnag-lakes-trek"
+            ]
+        },
+        {
+            "uid": "coorg-nelji-hill-trek",
+            "title": "Coorg Nelji Hill Trek",
+            "description": "",
+            "location": "",
+            "elevation": null,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy",
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:coorg-nelji-hill-trek"
+            ]
+        },
+        {
+            "uid": "goa-netravali-forest-trek",
+            "title": "Goa Netravali Forest Trek",
+            "description": "",
+            "location": "",
+            "elevation": null,
+            "duration": 3,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:goa-netravali-forest-trek"
+            ]
+        },
+        {
+            "uid": "gokarna-coastal-trek",
+            "title": "Gokarna Coastal Trek",
+            "description": "",
+            "location": "",
+            "elevation": 2782,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:gokarna-coastal-trek"
+            ]
+        },
+        {
+            "uid": "gutirayan-peak-trek",
+            "title": "Gutirayan Peak Trek",
+            "description": "",
+            "location": "",
+            "elevation": 4575,
+            "duration": 1,
+            "distance": null,
+            "difficulty": [
+                "easy",
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:gutirayan-peak-trek"
+            ]
+        },
+        {
+            "uid": "kodaikanal-black-rock-hill-trek",
+            "title": "Kodaikanal Black Rock Hill Trek",
+            "description": "",
+            "location": "",
+            "elevation": 5150,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:kodaikanal-black-rock-hill-trek"
+            ]
+        },
+        {
+            "uid": "mahabaleshwar-range-trek-sahyadri",
+            "title": "Mahabaleshwar Range Trek",
+            "description": "",
+            "location": "",
+            "elevation": 4300,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:mahabaleshwar-range-trek-sahyadri"
+            ]
+        },
+        {
+            "uid": "manali-kaisdhar-trek",
+            "title": "Manali Kaisdhar Trek for Beginners",
+            "description": "",
+            "location": "",
+            "elevation": 8300,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:manali-kaisdhar-trek"
+            ]
+        },
+        {
+            "uid": "mural-danda-trek",
+            "title": "Mural Danda Exploration",
+            "description": "",
+            "location": "",
+            "elevation": 12300,
+            "duration": 5,
+            "distance": null,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:mural-danda-trek"
+            ]
+        },
+        {
+            "uid": "narmada-backwaters-trek",
+            "title": "Narmada Backwaters Trek",
+            "description": "",
+            "location": "",
+            "elevation": 350,
+            "duration": 3,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:narmada-backwaters-trek"
+            ]
+        },
+        {
+            "uid": "odisha-debrigarh-sanctuary-trek",
+            "title": "Odisha Debrigarh Sanctuary Trek",
+            "description": "",
+            "location": "",
+            "elevation": null,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:odisha-debrigarh-sanctuary-trek"
+            ]
+        },
+        {
+            "uid": "patalkot-gorge-trek-madhya-pradesh",
+            "title": "Patalkot Gorge Trek",
+            "description": "",
+            "location": "",
+            "elevation": 2004,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:patalkot-gorge-trek-madhya-pradesh"
+            ]
+        },
+        {
+            "uid": "pench-tiger-trail",
+            "title": "Pench Tiger Trail",
+            "description": "",
+            "location": "",
+            "elevation": 2004,
+            "duration": 4,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:pench-tiger-trail"
+            ]
+        },
+        {
+            "uid": "sanjay-dubri-lakes-trek-madhya-pradesh",
+            "title": "Sanjay Dubri Lakes Trek",
+            "description": "",
+            "location": "",
+            "elevation": 1400,
+            "duration": 5,
+            "distance": null,
+            "difficulty": [
+                "easy",
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:sanjay-dubri-lakes-trek-madhya-pradesh"
+            ]
+        },
+        {
+            "uid": "spiti-monastery-trek",
+            "title": "Spiti Monastery Trek",
+            "description": "",
+            "location": "",
+            "elevation": 15640,
+            "duration": 7,
+            "distance": null,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:spiti-monastery-trek"
+            ]
+        },
+        {
+            "uid": "vellore-amirthi-forest-trek",
+            "title": "Vellore Amirthi Forest Trek",
+            "description": "",
+            "location": "",
+            "elevation": null,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:vellore-amirthi-forest-trek"
+            ]
+        },
+        {
+            "uid": "winter-camp-south-india",
+            "title": "Winter Trekking Camp for Children",
+            "description": "",
+            "location": "",
+            "elevation": 3790,
+            "duration": 3,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:winter-camp-south-india"
+            ]
+        },
+        {
+            "uid": "yelagiri-nature-camp-trek",
+            "title": "Yelagiri Nature Camp & Trek",
+            "description": "",
+            "location": "",
+            "elevation": 4626,
+            "duration": 2,
+            "distance": null,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:yelagiri-nature-camp-trek"
+            ]
+        },
+        {
+            "uid": "ali-bedni-bugyal-youth-camp-trek",
+            "title": "Youth Camp on Ali Bedni Bugyal",
+            "description": "",
+            "location": "",
+            "elevation": 12550,
+            "duration": 9,
+            "distance": null,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "indiahikes:ali-bedni-bugyal-youth-camp-trek"
+            ]
+        },
+        {
+            "uid": "Bajre-Dara-trek",
+            "title": "Bajre Dara Trek",
+            "description": "",
+            "location": "Sikkim",
+            "elevation": 11000,
+            "duration": 5,
+            "distance": 22,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:Bajre-Dara-trek"
+            ]
+        },
+        {
+            "uid": "binsar-trek",
+            "title": "Binsar Weekend Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 7400,
+            "duration": 2,
+            "distance": 20,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:binsar-trek"
+            ]
+        },
+        {
+            "uid": "chopta-chandrashila-3-day-trek",
+            "title": "Chopta Chandrashila 3 Day Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 12000,
+            "duration": 3,
+            "distance": 10,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:chopta-chandrashila-3-day-trek"
+            ]
+        },
+        {
+            "uid": "dudhatoli-trek",
+            "title": "Dudhatoli Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 9982,
+            "duration": 5,
+            "distance": 33,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:dudhatoli-trek"
+            ]
+        },
+        {
+            "uid": "gaumukh-gangotri-trek",
+            "title": "Gaumukh Gangotri Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 13400,
+            "duration": 6,
+            "distance": 34,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:gaumukh-gangotri-trek"
+            ]
+        },
+        {
+            "uid": "ghorepani-poonhill-trek",
+            "title": "Ghorepani Poonhill Trek",
+            "description": "",
+            "location": "Nepal",
+            "elevation": 8900,
+            "duration": 5,
+            "distance": 32,
+            "difficulty": [
+                "easy"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:ghorepani-poonhill-trek"
+            ]
+        },
+        {
+            "uid": "kang-yaste-I-and-kang-yaste-II-Peak-Expedition",
+            "title": "Kang Yatse 1 & 2 Twin Peak Expedition",
+            "description": "",
+            "location": "Ladakh",
+            "elevation": 21000,
+            "duration": 15,
+            "distance": 94,
+            "difficulty": [
+                "challenging"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:kang-yaste-I-and-kang-yaste-II-Peak-Expedition"
+            ]
+        },
+        {
+            "uid": "Kang-yaste-I",
+            "title": "Kang Yatse 1 Peak Expedition",
+            "description": "",
+            "location": "Ladakh",
+            "elevation": 21000,
+            "duration": 13,
+            "distance": 81,
+            "difficulty": [
+                "challenging"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:Kang-yaste-I"
+            ]
+        },
+        {
+            "uid": "langtang-kyanjin-gompa-trek",
+            "title": "Langtang Kyanjin Gompa Trek",
+            "description": "",
+            "location": "Nepal",
+            "elevation": 16400,
+            "duration": 10,
+            "distance": 82,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:langtang-kyanjin-gompa-trek"
+            ]
+        },
+        {
+            "uid": "Lobuche-Peak-Trek",
+            "title": "Lobuche Peak Trek",
+            "description": "",
+            "location": "Nepal",
+            "elevation": 20100,
+            "duration": 18,
+            "distance": 124,
+            "difficulty": [
+                "challenging"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:Lobuche-Peak-Trek"
+            ]
+        },
+        {
+            "uid": "manaslu-circuit-trek",
+            "title": "Manaslu Circuit Trek",
+            "description": "",
+            "location": "Nepal",
+            "elevation": 17100,
+            "duration": 14,
+            "distance": 140,
+            "difficulty": [
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:manaslu-circuit-trek"
+            ]
+        },
+        {
+            "uid": "mardi-himal-trek",
+            "title": "Mardi Himal Trek",
+            "description": "",
+            "location": "Nepal",
+            "elevation": 14800,
+            "duration": 6,
+            "distance": 56,
+            "difficulty": [
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:mardi-himal-trek"
+            ]
+        },
+        {
+            "uid": "mount-elbrus-expedition",
+            "title": "Mount Elbrus Expedition",
+            "description": "",
+            "location": "Russia",
+            "elevation": 18510,
+            "duration": 8,
+            "distance": 32,
+            "difficulty": [
+                "challenging"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:mount-elbrus-expedition"
+            ]
+        },
+        {
+            "uid": "mukta-top-trek",
+            "title": "Mukta Top Trek",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 11820,
+            "duration": 6,
+            "distance": 27,
+            "difficulty": [
+                "easy",
+                "moderate"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:mukta-top-trek"
+            ]
+        },
+        {
+            "uid": "panchkedar-trek",
+            "title": "Panchkedar Trek & Drive",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 12000,
+            "duration": 12,
+            "distance": 107,
+            "difficulty": [
+                "moderate",
+                "difficult"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:panchkedar-trek"
+            ]
+        },
+        {
+            "uid": "satopanth-peak-expedition",
+            "title": "Satopanth Peak Expedition",
+            "description": "",
+            "location": "Uttarakhand",
+            "elevation": 23210,
+            "duration": 22,
+            "distance": 79,
+            "difficulty": [
+                "challenging"
+            ],
+            "type": [],
+            "tags": [],
+            "bestTimeToTarget": [],
+            "itinerary": null,
+            "offers": [
+                "trek-the-himalayas:satopanth-peak-expedition"
             ]
         }
     ]
