@@ -28,13 +28,7 @@ FIELDS = ("title", "description", "location", "elevation", "duration", "distance
           "bestTimeToTarget", "itinerary")
 # {uid: fields} where the live value is wrong and the file's value must replace it, even with a blank.
 # Remove an entry once it has been imported, or it will undo later edits made on the site.
-CORRECTIONS = {"dodital-darwa-pass-trek": {"elevation"},
-               # Daily heights were in metres, not feet
-               "annapurna-base-camp-trek": {"itinerary"},
-               "Annapurna-Circuit-Trek": {"itinerary"},
-               "khopra-ridge-khayar-lake": {"itinerary"},
-               "kinnaur-kailash-trek": {"itinerary"},
-               "manimahesh-trek": {"itinerary"}}
+CORRECTIONS = {}
 # Collections that point at a trek through mountain_id
 ACTIVITY = ("bookmarks", "reviews", "community_photos", "bookings")
 
