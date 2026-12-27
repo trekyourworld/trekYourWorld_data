@@ -6,11 +6,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import import_treks
-from import_treks import FIELDS, lowest_price, new_document, plan
+from import_treks import FIELDS, activity_type, lowest_price, new_document, plan
 
 
 def trek(uid, **extra):
-    return {**dict.fromkeys(FIELDS), "uid": uid, "title": uid, "offers": [], **extra}
+    return {**dict.fromkeys(FIELDS), "uid": uid, "title": uid, "offers": [], "nights": [], "nights_source": "", **extra}
 
 
 def offer(_id, rupees, running=None):
@@ -44,6 +44,17 @@ class Plan(unittest.TestCase):
             "closed": {"cost_minor_units": 0, "currency": "INR"},  # an old price does not stay behind
         })
         self.assertEqual(archive, ["copy-of-a"])
+
+    def test_nights_always_follow_the_file(self):
+        old, new = [{"place": "A", "height_m": 1, "day": "walk"}], [{"place": "B", "height_m": None, "day": ""}]
+        live = [{"uid": "same", "nights": old, "nights_source": "notes"}, {"uid": "changed", "nights": old, "nights_source": "notes"},
+                {"uid": "gone", "nights": old, "nights_source": "notes"}, {"uid": "never"}]
+        _, updates, _ = plan([trek("same", nights=old, nights_source="notes"), trek("changed", nights=new, nights_source="notes"),
+                              trek("gone"), trek("never")], [], {}, [{"title": d["uid"], **d} for d in live])
+        self.assertEqual(updates, {"changed": {"nights": new}, "gone": {"nights": [], "nights_source": ""}})
+
+    def test_activity_type(self):
+        self.assertEqual([activity_type(t) for t in (["mountain", "expedition"], ["trek"], [])], ["peak", "trek", ""])
 
     def test_stops_on_a_repeated_uid(self):
         with self.assertRaises(ValueError):

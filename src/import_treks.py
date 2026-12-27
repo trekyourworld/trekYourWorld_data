@@ -7,7 +7,7 @@
 - Live treks are matched by uid. They keep their uuid, slug, status and every detail already filled in,
   so edits made on the site survive. The file only fills blanks. To replace a live value, add it to
   CORRECTIONS below.
-- The offer links and the lowest price always follow the files.
+- The offer links, the lowest price and the nights always follow the files.
 - New treks are added as drafts, which the site hides.
 - Another name for a trek (a uid in src/trek_matches.json) is archived.
 - Nothing is deleted, and it is safe to run again.
@@ -21,12 +21,20 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
+from nights import nights_for
+
 ROOT = Path(__file__).resolve().parent.parent
-FIELDS = ("title", "description", "location", "elevation", "duration", "distance", "difficulty", "type", "tags",
+FIELDS = ("title", "description", "location", "elevation", "duration", "distance", "difficulty", "type", "activity_type", "tags",
           "bestTimeToTarget", "itinerary")
 # {uid: fields} where the live value is wrong and the file's value must replace it, even with a blank.
 # Remove an entry once it has been imported, or it will undo later edits made on the site.
-CORRECTIONS = {"dodital-darwa-pass-trek": {"elevation"}}
+CORRECTIONS = {"dodital-darwa-pass-trek": {"elevation"},
+               # Daily heights were in metres, not feet
+               "annapurna-base-camp-trek": {"itinerary"},
+               "Annapurna-Circuit-Trek": {"itinerary"},
+               "khopra-ridge-khayar-lake": {"itinerary"},
+               "kinnaur-kailash-trek": {"itinerary"},
+               "manimahesh-trek": {"itinerary"}}
 # Collections that point at a trek through mountain_id
 ACTIVITY = ("bookmarks", "reviews", "community_photos", "bookings")
 
@@ -36,6 +44,11 @@ def lowest_price(offers):
     # The API rounds the same way (Offer.TotalMinor)
     return min(((o["price"]["amount_minor"] * (100 + (o["price"]["gst_pct"] or 0)) + 50) // 100
                 for o in offers if o["price"] and o["running"] is not False), default=0)
+
+
+def activity_type(types):
+    """The site keeps one type per trek. A mountain is listed for information, so it is a peak."""
+    return "peak" if "mountain" in types else types[0] if types else ""
 
 
 def plan(treks, offers, matches, live):
@@ -61,6 +74,7 @@ def plan(treks, offers, matches, live):
             change |= price
         if trek["offers"] != (doc.get("offers") or []):
             change["offers"] = trek["offers"]
+        change |= {f: trek[f] for f in ("nights", "nights_source") if trek[f] != (doc.get(f) or type(trek[f])())}
         if change:
             updates[trek["uid"]] = change
     archive = [uid for uid in matches if uid in by_uid and by_uid[uid].get("status") != "archived"]
@@ -85,6 +99,11 @@ def main(db, expected):
     treks, offers, matches = load("data/treks.json")["data"], load("data/offers.json")["data"], load("src/trek_matches.json")
     if {i for t in treks for i in t["offers"]} != {o["_id"] for o in offers}:
         sys.exit("treks.json and offers.json do not match. Run src/parse_xlsx.py again.")
+
+    answers, by_id = load("data/day_types.json"), {o["_id"]: o for o in offers}
+    for trek in treks:
+        trek["nights"], trek["nights_source"] = nights_for(trek, by_id, answers)
+        trek["activity_type"] = activity_type(trek["type"])
 
     mountains = db["mountains_data"]
     live = list(mountains.find())
