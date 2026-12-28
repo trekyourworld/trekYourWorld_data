@@ -13,8 +13,8 @@ def trek(uid, **extra):
     return {**dict.fromkeys(FIELDS), "uid": uid, "title": uid, "offers": [], "nights": [], "nights_source": "", **extra}
 
 
-def offer(_id, rupees, running=None):
-    return {"_id": _id, "running": running, "price": rupees and {"amount_minor": rupees * 100, "gst_pct": 5}}
+def offer(_id, rupees, running=None, seen_on="2026-12-22"):
+    return {"_id": _id, "running": running, "price": rupees and {"amount_minor": rupees * 100, "gst_pct": 5, "seen_on": seen_on}}
 
 
 class Plan(unittest.TestCase):
@@ -30,18 +30,21 @@ class Plan(unittest.TestCase):
             {"uid": "old-copy", "title": "A", "uuid": "4", "status": "archived"},
             {"uid": "wrong", "title": "wrong", "itinerary": {"stops": [1]}, "elevation": 1, "uuid": "5"},
             {"uid": "closed", "title": "closed", "offers": ["x:c"], "cost_minor_units": 500, "uuid": "6"},
+            {"uid": "rechecked", "title": "rechecked", "offers": ["x:r"], "cost_minor_units": 10500, "price_seen_on": "2026-10-01"},
             {"uid": "", "title": "guide trail"}, {"title": "guide trail"},
         ]
         new, updates, archive = plan(
             [trek("a", distance=40, description="file text", offers=["x:a", "y:a"]), trek("same"),
-             trek("wrong", elevation=2), trek("closed", offers=["x:c"]), trek("b")],
-            [offer("x:a", 1000), offer("y:a", 900), offer("x:c", 100, running=False)],
+             trek("wrong", elevation=2), trek("closed", offers=["x:c"]), trek("b"), trek("rechecked", offers=["x:r"])],
+            [offer("x:a", 1000), offer("y:a", 900), offer("x:c", 100, running=False), offer("x:r", 100)],
             {"copy-of-a": "a", "old-copy": "a", "provider-slug": "a"}, live)
         self.assertEqual([t["uid"] for t in new], ["b"])
         self.assertEqual(updates, {
-            "a": {"distance": 40, "offers": ["x:a", "y:a"], "cost_minor_units": 94500, "currency": "INR"},
+            "a": {"distance": 40, "offers": ["x:a", "y:a"], "cost_minor_units": 94500, "currency": "INR",
+                  "price_seen_on": "2026-12-22"},
             "wrong": {"itinerary": None, "elevation": 2},
-            "closed": {"cost_minor_units": 0, "currency": "INR"},  # an old price does not stay behind
+            "closed": {"cost_minor_units": 0, "currency": "INR", "price_seen_on": ""},  # an old price does not stay behind
+            "rechecked": {"cost_minor_units": 10500, "currency": "INR", "price_seen_on": "2026-12-22"},
         })
         self.assertEqual(archive, ["copy-of-a"])
 
@@ -61,10 +64,10 @@ class Plan(unittest.TestCase):
             plan([], [], {}, [{"uid": "a"}, {"uid": "a"}])
 
     def test_lowest_price(self):
-        self.assertEqual(lowest_price([]), 0)
-        self.assertEqual(lowest_price([offer("a", None), offer("b", 10, running=False)]), 0)
-        self.assertEqual(lowest_price([offer("a", 13250), offer("b", 14450, running=True)]), 1391250)
-        self.assertEqual(lowest_price([{"running": None, "price": {"amount_minor": 1010, "gst_pct": 5}}]), 1061)
+        self.assertEqual(lowest_price([]), (0, ""))
+        self.assertEqual(lowest_price([offer("a", None), offer("b", 10, running=False)]), (0, ""))
+        self.assertEqual(lowest_price([offer("a", 13250, seen_on="2026-10-01"), offer("b", 14450, running=True)]), (1391250, "2026-10-01"))
+        self.assertEqual(lowest_price([{"running": None, "price": {"amount_minor": 1010, "gst_pct": 5, "seen_on": "2026-12-22"}}])[0], 1061)
 
     def test_new_treks_are_drafts(self):
         doc = new_document(trek("b", title="Mt. Deo Tibba (Peak)"), datetime(2026, 1, 1))

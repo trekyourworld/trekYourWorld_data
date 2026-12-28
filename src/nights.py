@@ -139,6 +139,8 @@ def nights_for(trek, offers, answers):
     options.append((trek["uid"], "notes", stops, from_notes))
     for source_id, source, days, read in options:
         nights = read(trim(days)) if whole(days) else []
+        if source == "notes" and trek["duration"] and len(nights) >= trek["duration"]:
+            continue  # our notes describe a longer route than the trek we list
         if usable(nights, highest_m):
             for day, answer in answers.get(source_id, {}).items():
                 nights[int(day) - 1]["day"] = answer["type"]
