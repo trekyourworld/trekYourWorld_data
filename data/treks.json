@@ -124,27 +124,27 @@
                         "title": "Drive from Pokhara to Nayapul and trek to Tikhedhunga",
                         "description": "Begin your journey with a scenic 1.5-hour drive from Pokhara to Nayapul (1,070m). Start trekking from Nayapul, following the Modi Khola river through traditional villages and terraced farmlands. End the day at Tikhedhunga (1,540m), a small settlement with teahouses offering mountain views.",
                         "distance": 8,
-                        "elevation_gain": 470,
+                        "elevation_gain": 1542,
                         "elevation_loss": 0,
-                        "current_elevation": 1540
+                        "current_elevation": 5052
                     },
                     {
                         "day": 2,
                         "title": "Trek from Tikhedhunga to Ghorepani",
                         "description": "The day begins with a challenging climb up the famous 'stone staircase' of about 3,300 steps to Ulleri (2,080m). Continue through beautiful rhododendron and oak forests to reach Ghorepani (2,850m), known for its panoramic mountain views and vibrant Gurung culture.",
                         "distance": 9,
-                        "elevation_gain": 1310,
+                        "elevation_gain": 4298,
                         "elevation_loss": 0,
-                        "current_elevation": 2850
+                        "current_elevation": 9350
                     },
                     {
                         "day": 3,
                         "title": "Hike to Poon Hill for sunrise and trek to Tadapani",
                         "description": "Wake up early for a 45-minute hike to Poon Hill (3,210m) to witness a spectacular sunrise over the Annapurna and Dhaulagiri ranges. Return to Ghorepani for breakfast, then trek through dense rhododendron forests to Tadapani (2,630m), offering magnificent views of Machhapuchhre (Fishtail Mountain).",
                         "distance": 7,
-                        "elevation_gain": 360,
-                        "elevation_loss": 580,
-                        "current_elevation": 2630
+                        "elevation_gain": 1181,
+                        "elevation_loss": 1903,
+                        "current_elevation": 8629
                     },
                     {
                         "day": 4,
@@ -152,35 +152,35 @@
                         "description": "The trail descends through lush forests and terraced fields to the Modi Khola river. Cross the river and climb to reach Chhomrong (2,170m), a beautiful Gurung village situated on the lap of Annapurna South with amazing views of Machhapuchhre.",
                         "distance": 10,
                         "elevation_gain": 0,
-                        "elevation_loss": 460,
-                        "current_elevation": 2170
+                        "elevation_loss": 1509,
+                        "current_elevation": 7119
                     },
                     {
                         "day": 5,
                         "title": "Trek from Chhomrong to Bamboo",
                         "description": "Descend on stone steps to cross the Chhomrong Khola, then climb to Sinuwa (2,350m). The trail continues through dense bamboo and rhododendron forests, gradually entering the Modi Khola valley. Arrive at Bamboo (2,310m), a small settlement with a few teahouses surrounded by bamboo forests.",
                         "distance": 7,
-                        "elevation_gain": 140,
+                        "elevation_gain": 459,
                         "elevation_loss": 0,
-                        "current_elevation": 2310
+                        "current_elevation": 7579
                     },
                     {
                         "day": 6,
                         "title": "Trek from Bamboo to Deurali",
                         "description": "The trail follows the Modi Khola river, climbing through bamboo and rhododendron forests to Himalaya Hotel (2,840m). Continue ascending through increasingly sparse vegetation as you gain altitude, reaching Deurali (3,230m), the last settlement before Machhapuchhre Base Camp.",
                         "distance": 7,
-                        "elevation_gain": 920,
+                        "elevation_gain": 3018,
                         "elevation_loss": 0,
-                        "current_elevation": 3230
+                        "current_elevation": 10597
                     },
                     {
                         "day": 7,
                         "title": "Trek from Deurali to Annapurna Base Camp via Machhapuchhre Base Camp",
                         "description": "Trek through rocky terrain as the valley widens, with majestic views of the surrounding peaks. Reach Machhapuchhre Base Camp (3,700m) for lunch, then continue the ascent to Annapurna Base Camp (4,130m). Witness the panoramic mountain amphitheater of Annapurna I, Annapurna South, Machhapuchhre, and other peaks.",
                         "distance": 6,
-                        "elevation_gain": 900,
+                        "elevation_gain": 2953,
                         "elevation_loss": 0,
-                        "current_elevation": 4130
+                        "current_elevation": 13550
                     },
                     {
                         "day": 8,
@@ -188,8 +188,8 @@
                         "description": "Wake up early to witness the magical sunrise on the Annapurna range. After breakfast, begin the descent, retracing your steps through Machhapuchhre Base Camp and Deurali. Continue descending to Bamboo (2,310m), covering a significant distance downhill.",
                         "distance": 13,
                         "elevation_gain": 0,
-                        "elevation_loss": 1820,
-                        "current_elevation": 2310
+                        "elevation_loss": 5971,
+                        "current_elevation": 7579
                     },
                     {
                         "day": 9,
@@ -197,8 +197,8 @@
                         "description": "Continue descending through Sinuwa and Chhomrong. After Chhomrong, take a side trail to Jhinu Danda (1,780m), known for its natural hot springs. Take a refreshing dip in the hot springs before driving back to Pokhara, marking the end of your trek.",
                         "distance": 7,
                         "elevation_gain": 0,
-                        "elevation_loss": 530,
-                        "current_elevation": 1780
+                        "elevation_loss": 1739,
+                        "current_elevation": 5840
                     }
                 ]
             },
@@ -242,106 +242,106 @@
                         "distance": 185,
                         "elevation_gain": 0,
                         "elevation_loss": 0,
-                        "current_elevation": 760
+                        "current_elevation": 2493
                     },
                     {
                         "day": 2,
                         "title": "Trek from Besisahar to Khudi",
                         "description": "Start your trek along the Marsyangdi River valley, passing through subtropical forests and traditional villages. Reach Khudi (790m), a small settlement with views of Himalchuli peak. First exposure to local Gurung culture.",
                         "distance": 9,
-                        "elevation_gain": 30,
+                        "elevation_gain": 98,
                         "elevation_loss": 0,
-                        "current_elevation": 790
+                        "current_elevation": 2592
                     },
                     {
                         "day": 3,
                         "title": "Trek from Khudi to Bahundanda",
                         "description": "Continue along the Marsyangdi River, crossing suspension bridges and passing waterfalls. Gradual climb to Bahundanda (1310m), a ridgetop village offering panoramic views of the surrounding valleys and mountains.",
                         "distance": 8,
-                        "elevation_gain": 520,
+                        "elevation_gain": 1706,
                         "elevation_loss": 0,
-                        "current_elevation": 1310
+                        "current_elevation": 4298
                     },
                     {
                         "day": 4,
                         "title": "Trek from Bahundanda to Jagat",
                         "description": "Descend to the Marsyangdi River, then follow its course through terraced fields and small settlements. Pass through Syange village and a beautiful waterfall before reaching Jagat (1300m), a well-organized stone-paved village.",
                         "distance": 10,
-                        "elevation_gain": 150,
-                        "elevation_loss": 160,
-                        "current_elevation": 1300
+                        "elevation_gain": 492,
+                        "elevation_loss": 525,
+                        "current_elevation": 4265
                     },
                     {
                         "day": 5,
                         "title": "Trek from Jagat to Dharapani",
                         "description": "Trek through dense forests with increasing mountain views. Cross the iconic Tal village, the first settlement in the flat valley floor. Continue to Dharapani (1860m), the entry point to the Manang district, where Buddhist culture becomes more prominent.",
                         "distance": 12,
-                        "elevation_gain": 560,
+                        "elevation_gain": 1837,
                         "elevation_loss": 0,
-                        "current_elevation": 1860
+                        "current_elevation": 6102
                     },
                     {
                         "day": 6,
                         "title": "Trek from Dharapani to Chame",
                         "description": "Ascend through pine forests with impressive views of Manaslu and Annapurna II. Pass through several traditional villages including Bagarchhap and Timang. Reach Chame (2670m), the administrative headquarters of Manang district, known for its hot springs and magnificent views of Annapurna II.",
                         "distance": 15,
-                        "elevation_gain": 810,
+                        "elevation_gain": 2657,
                         "elevation_loss": 0,
-                        "current_elevation": 2670
+                        "current_elevation": 8760
                     },
                     {
                         "day": 7,
                         "title": "Trek from Chame to Upper Pisang",
                         "description": "Trek through a narrow steep valley with pine forests. Pass the massive rock face of Paungda Danda, considered sacred by locals. Reach Upper Pisang (3300m), offering spectacular views of Annapurna II, III, and IV, with a chance to visit an ancient monastery.",
                         "distance": 14,
-                        "elevation_gain": 630,
+                        "elevation_gain": 2067,
                         "elevation_loss": 0,
-                        "current_elevation": 3300
+                        "current_elevation": 10827
                     },
                     {
                         "day": 8,
                         "title": "Trek from Upper Pisang to Manang via Ngawal",
                         "description": "Take the higher trail through Ngawal and Ghyaru, offering panoramic mountain views. The landscape becomes increasingly arid and windswept. Arrive at Manang (3540m), the main village of the region, surrounded by impressive peaks including Gangapurna and Annapurna III.",
                         "distance": 16,
-                        "elevation_gain": 240,
+                        "elevation_gain": 787,
                         "elevation_loss": 0,
-                        "current_elevation": 3540
+                        "current_elevation": 11614
                     },
                     {
                         "day": 9,
                         "title": "Acclimatization day in Manang",
                         "description": "Essential acclimatization day before heading to higher altitudes. Take short hikes around Manang, such as to Ice Lake (4600m) or Gangapurna Lake, visit the local monastery, or attend an altitude sickness information session at the Himalayan Rescue Association post.",
                         "distance": 5,
-                        "elevation_gain": 300,
-                        "elevation_loss": 300,
-                        "current_elevation": 3540
+                        "elevation_gain": 984,
+                        "elevation_loss": 984,
+                        "current_elevation": 11614
                     },
                     {
                         "day": 10,
                         "title": "Trek from Manang to Khangsar",
                         "description": "Leave the main Annapurna Circuit trail and head west toward Tilicho Lake. Trek through sparse juniper bushes and barren landscapes to Khangsar (3745m), the last permanent settlement before Tilicho Lake. Notice the distinct Tibetan influence in architecture and culture.",
                         "distance": 6,
-                        "elevation_gain": 205,
+                        "elevation_gain": 673,
                         "elevation_loss": 0,
-                        "current_elevation": 3745
+                        "current_elevation": 12287
                     },
                     {
                         "day": 11,
                         "title": "Trek from Khangsar to Tilicho Base Camp",
                         "description": "Trek through the 'landslide area,' a challenging section of loose scree slopes requiring careful footing. Cross several streams before reaching Tilicho Base Camp (4150m), situated in a high valley with dramatic views of surrounding peaks.",
                         "distance": 9,
-                        "elevation_gain": 405,
+                        "elevation_gain": 1329,
                         "elevation_loss": 0,
-                        "current_elevation": 4150
+                        "current_elevation": 13615
                     },
                     {
                         "day": 12,
                         "title": "Trek to Tilicho Lake and return to Base Camp",
                         "description": "Early morning start for Tilicho Lake (4920m), one of the highest lakes in the world. The ascent is steep but rewards with breathtaking views of the turquoise lake surrounded by snow-capped mountains. Spend time at this sacred site before returning to Tilicho Base Camp.",
                         "distance": 14,
-                        "elevation_gain": 770,
-                        "elevation_loss": 770,
-                        "current_elevation": 4150
+                        "elevation_gain": 2526,
+                        "elevation_loss": 2526,
+                        "current_elevation": 13615
                     },
                     {
                         "day": 13,
@@ -349,26 +349,26 @@
                         "description": "Return to the main circuit trail, rejoining at Yak Kharka (4020m). The trail traverses high alpine pastures where yak herders from Manang graze their livestock during summer. Witness the stark beauty of the high-altitude landscape with minimal vegetation.",
                         "distance": 12,
                         "elevation_gain": 0,
-                        "elevation_loss": 130,
-                        "current_elevation": 4020
+                        "elevation_loss": 427,
+                        "current_elevation": 13189
                     },
                     {
                         "day": 14,
                         "title": "Trek from Yak Kharka to Thorong Phedi",
                         "description": "Short but steep climb to Thorong Phedi (4540m), the base of Thorong La Pass. The landscape becomes increasingly barren and rocky. Afternoon rest and early dinner to prepare for the challenging pass crossing the next day.",
                         "distance": 6,
-                        "elevation_gain": 520,
+                        "elevation_gain": 1706,
                         "elevation_loss": 0,
-                        "current_elevation": 4540
+                        "current_elevation": 14895
                     },
                     {
                         "day": 15,
                         "title": "Cross Thorong La Pass and trek to Muktinath",
                         "description": "Pre-dawn start for the challenging crossing of Thorong La Pass (5416m), the highest point of the trek. The ascent is steep and demanding, especially in the thin air. From the pass, enjoy spectacular panoramic views of the Annapurna and Dhaulagiri ranges before descending 1600m to Muktinath (3800m), a sacred pilgrimage site for both Hindus and Buddhists.",
                         "distance": 15,
-                        "elevation_gain": 876,
-                        "elevation_loss": 1616,
-                        "current_elevation": 3800
+                        "elevation_gain": 2874,
+                        "elevation_loss": 5302,
+                        "current_elevation": 12467
                     }
                 ]
             },
@@ -2079,7 +2079,7 @@
             "uid": "chandrakhani-pass-trek",
             "description": "The Chandrakhani Pass Trek is a scenic journey that offers stunning views of the Kullu Valley and the surrounding peaks. The trek takes you through beautiful forests, lush meadows, and charming villages. The pass itself offers a breathtaking view of the surrounding peaks and valleys. This trek is perfect for those seeking a scenic and culturally rich trekking experience.",
             "elevation": 12180,
-            "duration": 8,
+            "duration": 5,
             "difficulty": [
                 "moderate"
             ],
@@ -5342,54 +5342,54 @@
                         "title": "Drive from Pokhara to Nayapul, trek to Ghandruk",
                         "description": "Drive from Pokhara to Nayapul (1,070 m), then trek through terraced fields and traditional villages to Ghandruk (1,940 m), a large Gurung village with stunning views of Annapurna South and Machapuchare. Overnight in a teahouse.",
                         "distance": 10,
-                        "elevation_gain": 870,
+                        "elevation_gain": 2854,
                         "elevation_loss": 0,
-                        "current_elevation": 1940
+                        "current_elevation": 6365
                     },
                     {
                         "day": 2,
                         "title": "Ghandruk to Tadapani",
                         "description": "Trek through rhododendron and oak forests, with occasional views of the Annapurna range. Reach Tadapani (2,630 m), a small settlement with panoramic mountain views. Overnight in a teahouse.",
                         "distance": 8,
-                        "elevation_gain": 690,
+                        "elevation_gain": 2264,
                         "elevation_loss": 0,
-                        "current_elevation": 2630
+                        "current_elevation": 8629
                     },
                     {
                         "day": 3,
                         "title": "Tadapani to Dobato",
                         "description": "Leave the main trail and ascend through dense forests and open meadows to Dobato (3,420 m). Enjoy sunset views of Dhaulagiri and Annapurna ranges from Muldai View Point. Overnight in a teahouse.",
                         "distance": 10,
-                        "elevation_gain": 790,
+                        "elevation_gain": 2592,
                         "elevation_loss": 0,
-                        "current_elevation": 3420
+                        "current_elevation": 11220
                     },
                     {
                         "day": 4,
                         "title": "Dobato to Upper Chistibung",
                         "description": "Trek through rhododendron forests and alpine pastures to Upper Chistibung (2,975 m). The trail is less crowded and offers chances to spot Himalayan monal and other wildlife. Overnight in a teahouse.",
                         "distance": 8,
-                        "elevation_gain": 200,
-                        "elevation_loss": 645,
-                        "current_elevation": 2975
+                        "elevation_gain": 656,
+                        "elevation_loss": 2116,
+                        "current_elevation": 9760
                     },
                     {
                         "day": 5,
                         "title": "Upper Chistibung to Khopra Ridge",
                         "description": "Ascend above the tree line to Khopra Ridge (3,660 m), with breathtaking views of Dhaulagiri, Annapurna South, Nilgiri, and more. Explore the ridge and enjoy the dramatic scenery. Overnight in a teahouse.",
                         "distance": 6,
-                        "elevation_gain": 685,
+                        "elevation_gain": 2247,
                         "elevation_loss": 0,
-                        "current_elevation": 3660
+                        "current_elevation": 12008
                     },
                     {
                         "day": 6,
                         "title": "Khopra Ridge to Khayar Lake (optional) and back",
                         "description": "Optional day hike to the sacred Khayar Lake (4,660 m), a challenging but rewarding excursion with spectacular mountain views. Return to Khopra Ridge for overnight stay.",
                         "distance": 14,
-                        "elevation_gain": 1000,
-                        "elevation_loss": 1000,
-                        "current_elevation": 3660
+                        "elevation_gain": 3281,
+                        "elevation_loss": 3281,
+                        "current_elevation": 12008
                     },
                     {
                         "day": 7,
@@ -5397,26 +5397,26 @@
                         "description": "Descend through alpine meadows and forests to Swanta (2,200 m), a traditional Magar village. Enjoy views of Dhaulagiri and experience local culture. Overnight in a teahouse.",
                         "distance": 10,
                         "elevation_gain": 0,
-                        "elevation_loss": 1460,
-                        "current_elevation": 2200
+                        "elevation_loss": 4790,
+                        "current_elevation": 7218
                     },
                     {
                         "day": 8,
                         "title": "Swanta to Ghorepani",
                         "description": "Trek through terraced fields and forests to Ghorepani (2,850 m), a popular stop on the Annapurna circuit. Option to hike to Poon Hill for sunset views. Overnight in a teahouse.",
                         "distance": 8,
-                        "elevation_gain": 650,
+                        "elevation_gain": 2133,
                         "elevation_loss": 0,
-                        "current_elevation": 2850
+                        "current_elevation": 9350
                     },
                     {
                         "day": 9,
                         "title": "Ghorepani to Nayapul, drive to Pokhara",
                         "description": "Early morning hike to Poon Hill (3,210 m) for sunrise views (optional). Descend through forests and villages to Nayapul, then drive back to Pokhara. Trek ends.",
                         "distance": 15,
-                        "elevation_gain": 360,
-                        "elevation_loss": 1740,
-                        "current_elevation": 820
+                        "elevation_gain": 1181,
+                        "elevation_loss": 5709,
+                        "current_elevation": 2690
                     }
                 ]
             },
@@ -7146,7 +7146,7 @@
             "title": "Nafran Valley Trek",
             "uid": "nafran-valley-trek",
             "description": "The Nafran Valley Trek is a captivating journey that offers stunning views of the Himalayan peaks and the beautiful valleys of Jammu and Kashmir. The trek takes you through lush green meadows, dense forests, and charming villages. The valley is also home to a diverse range of flora and fauna, including the elusive snow leopard. This trek is ideal for those seeking a unique and breathtaking natural experience.",
-            "elevation": 11270,
+            "elevation": 13800,
             "duration": 7,
             "difficulty": [
                 "moderate"
@@ -7240,7 +7240,7 @@
             "title": "Nag Tibba Trek",
             "uid": "nag-tibba-trek",
             "description": "The Nag Tibba Trek is a short and scenic trek that takes you to the Nag Tibba, the highest peak in the Nag Tibba range, offering stunning views of the surrounding peaks and valleys. The trek takes you through beautiful forests, lush meadows, and rocky terrains. This trek is ideal for those looking for a quick escape into the mountains.",
-            "elevation": 13750,
+            "elevation": 9900,
             "duration": 2,
             "difficulty": [
                 "easy",
@@ -10368,36 +10368,36 @@
                         "title": "Shimla to Tangling Village (Drive)",
                         "description": "Arrive in Shimla and drive to Tangling village (2,400m), the trek base. The drive takes 8–9 hours (250 km) through scenic Kinnaur valley. Overnight in homestay/tent.",
                         "distance": 250,
-                        "elevation_gain": 2400,
+                        "elevation_gain": 7874,
                         "elevation_loss": 0,
-                        "current_elevation": 2400
+                        "current_elevation": 7874
                     },
                     {
                         "day": 2,
                         "title": "Tangling to Ganesh Park",
                         "description": "Begin trek from Tangling village. Ascend through forests, meadows, and streams to Ganesh Park (3,600m). Camp overnight.",
                         "distance": 12,
-                        "elevation_gain": 1200,
+                        "elevation_gain": 3937,
                         "elevation_loss": 0,
-                        "current_elevation": 3600
+                        "current_elevation": 11811
                     },
                     {
                         "day": 3,
                         "title": "Ganesh Park to Parvati Kund",
                         "description": "Steep ascent through rocky terrain to Parvati Kund (4,500m), a sacred high-altitude lake. Camp near Parvati Kund.",
                         "distance": 7,
-                        "elevation_gain": 900,
+                        "elevation_gain": 2953,
                         "elevation_loss": 0,
-                        "current_elevation": 4500
+                        "current_elevation": 14764
                     },
                     {
                         "day": 4,
                         "title": "Parvati Kund to Kinnaur Kailash Shivling and back",
                         "description": "Early morning trek to Kinnaur Kailash Shivling (4,800m), a 79-foot vertical rock pillar. Spend time at the Shivling, then return to Parvati Kund camp.",
                         "distance": 5,
-                        "elevation_gain": 300,
-                        "elevation_loss": 300,
-                        "current_elevation": 4500
+                        "elevation_gain": 984,
+                        "elevation_loss": 984,
+                        "current_elevation": 14764
                     },
                     {
                         "day": 5,
@@ -10405,8 +10405,8 @@
                         "description": "Descend from Parvati Kund to Ganesh Park, retracing your steps. Camp overnight.",
                         "distance": 7,
                         "elevation_gain": 0,
-                        "elevation_loss": 900,
-                        "current_elevation": 3600
+                        "elevation_loss": 2953,
+                        "current_elevation": 11811
                     },
                     {
                         "day": 6,
@@ -10414,8 +10414,8 @@
                         "description": "Descend to Tangling village. Drive to Reckong Peo or Kalpa (1 hour). Overnight in hotel/guesthouse.",
                         "distance": 13,
                         "elevation_gain": 0,
-                        "elevation_loss": 1200,
-                        "current_elevation": 2300
+                        "elevation_loss": 3937,
+                        "current_elevation": 7546
                     },
                     {
                         "day": 7,
@@ -10423,8 +10423,8 @@
                         "description": "Drive back to Shimla (8-9 hours, 250 km). Trek ends.",
                         "distance": 250,
                         "elevation_gain": 0,
-                        "elevation_loss": 2300,
-                        "current_elevation": 1040
+                        "elevation_loss": 7546,
+                        "current_elevation": 3412
                     }
                 ]
             },
@@ -10465,27 +10465,27 @@
                         "title": "Arrival at Bharmour",
                         "description": "Arrive at Bharmour (2,195m) from Chamba (65 km by road). Acclimatize and visit Chaurasi Temple. Overnight in guesthouse/homestay.",
                         "distance": 65,
-                        "elevation_gain": 2195,
+                        "elevation_gain": 7201,
                         "elevation_loss": 0,
-                        "current_elevation": 2195
+                        "current_elevation": 7201
                     },
                     {
                         "day": 2,
                         "title": "Bharmour to Hadsar (Drive), trek to Dhancho",
                         "description": "Drive to Hadsar (13 km). Trek from Hadsar to Dhancho (3,040m), passing through forests and streams. Camp at Dhancho.",
                         "distance": 7,
-                        "elevation_gain": 845,
+                        "elevation_gain": 2772,
                         "elevation_loss": 0,
-                        "current_elevation": 3040
+                        "current_elevation": 9974
                     },
                     {
                         "day": 3,
                         "title": "Dhancho to Manimahesh Lake",
                         "description": "Trek from Dhancho to Manimahesh Lake (4,080m) via Gauri Kund and Shiv Karotri. Steep ascent. Explore the sacred lake and temple. Camp near the lake.",
                         "distance": 7,
-                        "elevation_gain": 1040,
+                        "elevation_gain": 3412,
                         "elevation_loss": 0,
-                        "current_elevation": 4080
+                        "current_elevation": 13386
                     },
                     {
                         "day": 4,
@@ -10493,8 +10493,8 @@
                         "description": "Early morning visit to the lake. Trek back to Dhancho and Hadsar (14 km total). Drive to Bharmour. Overnight in guesthouse/homestay.",
                         "distance": 14,
                         "elevation_gain": 0,
-                        "elevation_loss": 1885,
-                        "current_elevation": 2195
+                        "elevation_loss": 6184,
+                        "current_elevation": 7201
                     },
                     {
                         "day": 5,
@@ -10502,8 +10502,8 @@
                         "description": "Drive back to Chamba or onward destination. Trek ends.",
                         "distance": 65,
                         "elevation_gain": 0,
-                        "elevation_loss": 2195,
-                        "current_elevation": 996
+                        "elevation_loss": 7201,
+                        "current_elevation": 3268
                     }
                 ]
             },

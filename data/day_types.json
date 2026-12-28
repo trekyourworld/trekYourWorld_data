@@ -1,0 +1,134 @@
+{
+    "bikat-adventures:annapurna-base-camp-trek": {
+        "6": {
+            "title": "Annapurna Base Camp (13,451 ft) to Bamboo (7,582 ft)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:audens-col-trek": {
+        "14": {
+            "title": "Kedarnath (3,590M) to Gaurikund (1,985M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:bali-pass-trek": {
+        "7": {
+            "title": "Base Camp (4678 M) to Lower Dhamni (3415 M) via Bali Pass (4950 M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:borasu-pass-trek": {
+        "3": {
+            "title": "Seema (2,260M) to Har ki Dun (3,510M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:buran-ghati-trek": {
+        "1": {
+            "title": "Shimla to Janglik (2804 M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:deo-tibba-base-camp-trek": {
+        "1": {
+            "title": "Manali - Khanol (2700m) - Chikka (3200 m)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:everest-base-camp-trek": {
+        "2": {
+            "title": "Kathmandu (1,330M) to Lukla (2,860M) to Phakding (2,652M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:ghepan-ghat-lake-trek": {
+        "1": {
+            "title": "Manali (2,050M) to Sissu (3,130M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:hampta-pass-chandratal-lake-trek": {
+        "1": {
+            "title": "Manali (2,050M) to Chikka (3,048M) via Jobra (2,743M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:kalihani-pass-trek": {
+        "1": {
+            "title": "Manali to Sangchar (7684 FT) to Jammu Paani (9843 FT)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:kalindi-khal-trek": {
+        "13": {
+            "title": "Arwa Tal to Badrinath (9,842 ft) via roadhead at Ghastoli (12,467 ft) - 12 km",
+            "type": ""
+        }
+    },
+    "bikat-adventures:khopra-ridge-trek-nepal": {
+        "7": {
+            "title": "Khopra ridge (12,581 ft) to Shwata (7,786 ft)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:mount-kilimanjaro-trek": {
+        "1": {
+            "title": "Welcome to Tanzania!",
+            "type": ""
+        }
+    },
+    "bikat-adventures:pangarchulla-peak-trek": {
+        "1": {
+            "title": "Dehradun (430M) to Joshimath (1,890M)/ Tugasi (2,556M)",
+            "type": ""
+        },
+        "6": {
+            "title": "Khulara (3,390M) to Tugasi (2,090M) to Joshimath (1,890M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:pin-parwati-pass-trek": {
+        "1": {
+            "title": "Bhuntar (2,000M) to Barsheni (2,580M)",
+            "type": ""
+        },
+        "9": {
+            "title": "Base Camp II (4,800M) to Wichkurung Thatch (3,500M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:yunam-peak-expedition": {
+        "3": {
+            "title": "Jispa to Bharatpur (4,500M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:gulabi-kantha-trek": {
+        "1": {
+            "title": "Dehradun (640 m) to Hanuman Chatti (2,400 m)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:manali-leh-cycle-expedition": {
+        "1": {
+            "title": "Briefing and Practice in Jagatsukh (1,951M)",
+            "type": ""
+        },
+        "2": {
+            "title": "Jagatsukh (1,951M) to Marhi (3,360M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:spiti-winter-homestay-trail": {
+        "1": {
+            "title": "Shimla (2,276M) to Kalpa (2,960M)",
+            "type": ""
+        }
+    },
+    "bikat-adventures:guwahati-tawang-bam-la-cycling": {
+        "6": {
+            "title": "Dirang to Senge (9,515 ft) - 48 km",
+            "type": ""
+        }
+    }
+}

@@ -7,7 +7,7 @@
 - Live treks are matched by uid. They keep their uuid, slug, status and every detail already filled in,
   so edits made on the site survive. The file only fills blanks. To replace a live value, add it to
   CORRECTIONS below.
-- The offer links and the lowest price always follow the files.
+- The offer links, the lowest price with its date, the nights and the map pin always follow the files.
 - New treks are added as drafts, which the site hides.
 - Another name for a trek (a uid in src/trek_matches.json) is archived.
 - Nothing is deleted, and it is safe to run again.
@@ -21,21 +21,40 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
+from nights import nights_for
+
 ROOT = Path(__file__).resolve().parent.parent
-FIELDS = ("title", "description", "location", "elevation", "duration", "distance", "difficulty", "type", "tags",
+FIELDS = ("title", "description", "location", "elevation", "duration", "distance", "difficulty", "type", "activity_type", "tags",
           "bestTimeToTarget", "itinerary")
 # {uid: fields} where the live value is wrong and the file's value must replace it, even with a blank.
 # Remove an entry once it has been imported, or it will undo later edits made on the site.
-CORRECTIONS = {"dodital-darwa-pass-trek": {"elevation"}}
+CORRECTIONS = {"nafran-valley-trek": {"elevation"}, "chandrakhani-pass-trek": {"duration"}}
 # Collections that point at a trek through mountain_id
 ACTIVITY = ("bookmarks", "reviews", "community_photos", "bookings")
 
 
 def lowest_price(offers):
-    """The cheapest price in paise including GST, or 0. Offers without a price or not running do not count."""
+    """The cheapest price in paise including GST and the day it was seen, or (0, ""). Offers without a price or
+    not running do not count."""
     # The API rounds the same way (Offer.TotalMinor)
-    return min(((o["price"]["amount_minor"] * (100 + (o["price"]["gst_pct"] or 0)) + 50) // 100
-                for o in offers if o["price"] and o["running"] is not False), default=0)
+    return min((((o["price"]["amount_minor"] * (100 + (o["price"]["gst_pct"] or 0)) + 50) // 100, o["price"]["seen_on"])
+                for o in offers if o["price"] and o["running"] is not False), default=(0, ""))
+
+
+def activity_type(types):
+    """The site keeps one type per trek. A mountain is listed for information, so it is a peak."""
+    return "peak" if "mountain" in types else types[0] if types else ""
+
+
+def set_pins(treks, pins):
+    """Give each trek its place on the map from data/pins.json, or None. The file also says why a trek has none."""
+    if unknown := pins.keys() - {t["uid"] for t in treks}:
+        raise ValueError(f"pins.json has treks that are not in treks.json: {sorted(unknown)}")
+    for trek in treks:
+        pin = pins.get(trek["uid"], {"none": ""})
+        trek["pin"] = None if "none" in pin else {"place": pin["place"], "lat": pin["lat"], "lon": pin["lon"]}
+        if trek["pin"] and not (pin["place"] and -90 <= pin["lat"] <= 90 and -180 <= pin["lon"] <= 180):
+            raise ValueError(f"the pin of {trek['uid']} is not a place on the map: {pin}")
 
 
 def plan(treks, offers, matches, live):
@@ -51,16 +70,18 @@ def plan(treks, offers, matches, live):
     new, updates = [], {}
     for trek in treks:
         doc = by_uid.get(trek["uid"])
-        price = {"cost_minor_units": lowest_price(offers[i] for i in trek["offers"]), "currency": "INR"}
+        cost, seen_on = lowest_price(offers[i] for i in trek["offers"])
+        price = {"cost_minor_units": cost, "currency": "INR", "price_seen_on": seen_on}
         if doc is None:
             new.append({**trek, **price})
             continue
         change = {f: trek[f] for f in FIELDS if trek[f] and not doc.get(f)}
         change |= {f: trek[f] for f in CORRECTIONS.get(trek["uid"], ()) if trek[f] != doc.get(f)}
-        if price["cost_minor_units"] != (doc.get("cost_minor_units") or 0):
+        if (cost, seen_on) != (doc.get("cost_minor_units") or 0, doc.get("price_seen_on") or ""):
             change |= price
         if trek["offers"] != (doc.get("offers") or []):
             change["offers"] = trek["offers"]
+        change |= {f: trek[f] for f in ("nights", "nights_source", "pin") if trek[f] != (doc.get(f) or type(trek[f])())}
         if change:
             updates[trek["uid"]] = change
     archive = [uid for uid in matches if uid in by_uid and by_uid[uid].get("status") != "archived"]
@@ -85,6 +106,12 @@ def main(db, expected):
     treks, offers, matches = load("data/treks.json")["data"], load("data/offers.json")["data"], load("src/trek_matches.json")
     if {i for t in treks for i in t["offers"]} != {o["_id"] for o in offers}:
         sys.exit("treks.json and offers.json do not match. Run src/parse_xlsx.py again.")
+
+    answers, by_id = load("data/day_types.json"), {o["_id"]: o for o in offers}
+    for trek in treks:
+        trek["nights"], trek["nights_source"] = nights_for(trek, by_id, answers)
+        trek["activity_type"] = activity_type(trek["type"])
+    set_pins(treks, load("data/pins.json"))
 
     mountains = db["mountains_data"]
     live = list(mountains.find())
