@@ -35,12 +35,13 @@ class Nights(unittest.TestCase):
 
     def test_refuses_routes_it_cannot_trust(self):
         self.assertFalse(whole([{"day": 1}, {"day": 9}]))  # the nights between are missing
-        trek = {"uid": "a", "elevation": 10000, "offers": [], "itinerary": {"stops": [
+        trek = {"uid": "a", "elevation": 10000, "duration": 2, "offers": [], "itinerary": {"stops": [
             {"day": 1, "title": "A to B", "current_elevation": 12000}, {"day": 2, "title": "B to A", "current_elevation": 1}]}}
         self.assertEqual(nights_for(trek, {}, {}), ([], ""))  # a night above the highest point
         trek["elevation"] = 12000
         nights, source = nights_for(trek, {}, {"a": {"1": {"title": "A to B", "type": "drive"}}})
         self.assertEqual((source, nights[0]["day"]), ("notes", "drive"))
+        self.assertEqual(nights_for({**trek, "duration": 1}, {}, {}), ([], ""))  # a night more than the trek has
 
 
 class Data(unittest.TestCase):

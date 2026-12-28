@@ -11,3 +11,4 @@ dist/
 .env
 output.json
 assets
+.claude/skills/find-pins/cache.json
