@@ -6,11 +6,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import import_treks
-from import_treks import FIELDS, activity_type, lowest_price, new_document, plan
+from import_treks import FIELDS, activity_type, lowest_price, new_document, plan, set_pins
 
 
 def trek(uid, **extra):
-    return {**dict.fromkeys(FIELDS), "uid": uid, "title": uid, "offers": [], "nights": [], "nights_source": "", **extra}
+    return {**dict.fromkeys(FIELDS), "uid": uid, "title": uid, "offers": [], "nights": [], "nights_source": "", "pin": None, **extra}
 
 
 def offer(_id, rupees, running=None, seen_on="2026-12-22"):
@@ -55,6 +55,21 @@ class Plan(unittest.TestCase):
         _, updates, _ = plan([trek("same", nights=old, nights_source="notes"), trek("changed", nights=new, nights_source="notes"),
                               trek("gone"), trek("never")], [], {}, [{"title": d["uid"], **d} for d in live])
         self.assertEqual(updates, {"changed": {"nights": new}, "gone": {"nights": [], "nights_source": ""}})
+
+    def test_pins_always_follow_the_file(self):
+        treks = [trek(uid) for uid in ("same", "moved", "added", "removed", "never", "none")]
+        a, b = {"place": "A", "lat": 31.02, "lon": 78.17}, {"place": "B", "lat": -8.41, "lon": 116.45}
+        set_pins(treks, {"same": {**a, "osm": "node/1"}, "moved": {**b, "osm": "node/2"}, "added": {**a, "osm": "node/1"},
+                         "none": {"none": "a cycling tour"}})
+        live = [{"uid": "same", "pin": a}, {"uid": "moved", "pin": a}, {"uid": "added"}, {"uid": "removed", "pin": a},
+                {"uid": "never"}, {"uid": "none", "pin": None}]
+        _, updates, _ = plan(treks, [], {}, [{"title": d["uid"], **d} for d in live])
+        self.assertEqual(updates, {"moved": {"pin": b}, "added": {"pin": a}, "removed": {"pin": None}})
+
+    def test_stops_on_a_wrong_pin(self):
+        for pins in ({"unknown": {"none": ""}}, {"a": {"place": "A", "lat": 91, "lon": 0}}, {"a": {"place": "", "lat": 1, "lon": 1}}):
+            with self.assertRaises(ValueError):
+                set_pins([trek("a")], pins)
 
     def test_activity_type(self):
         self.assertEqual([activity_type(t) for t in (["mountain", "expedition"], ["trek"], [])], ["peak", "trek", ""])

@@ -7,7 +7,7 @@
 - Live treks are matched by uid. They keep their uuid, slug, status and every detail already filled in,
   so edits made on the site survive. The file only fills blanks. To replace a live value, add it to
   CORRECTIONS below.
-- The offer links, the lowest price with its date, and the nights always follow the files.
+- The offer links, the lowest price with its date, the nights and the map pin always follow the files.
 - New treks are added as drafts, which the site hides.
 - Another name for a trek (a uid in src/trek_matches.json) is archived.
 - Nothing is deleted, and it is safe to run again.
@@ -46,6 +46,17 @@ def activity_type(types):
     return "peak" if "mountain" in types else types[0] if types else ""
 
 
+def set_pins(treks, pins):
+    """Give each trek its place on the map from data/pins.json, or None. The file also says why a trek has none."""
+    if unknown := pins.keys() - {t["uid"] for t in treks}:
+        raise ValueError(f"pins.json has treks that are not in treks.json: {sorted(unknown)}")
+    for trek in treks:
+        pin = pins.get(trek["uid"], {"none": ""})
+        trek["pin"] = None if "none" in pin else {"place": pin["place"], "lat": pin["lat"], "lon": pin["lon"]}
+        if trek["pin"] and not (pin["place"] and -90 <= pin["lat"] <= 90 and -180 <= pin["lon"] <= 180):
+            raise ValueError(f"the pin of {trek['uid']} is not a place on the map: {pin}")
+
+
 def plan(treks, offers, matches, live):
     """Compare the files with the live treks. Return (new treks, {live uid: fields to set}, uids to archive)."""
     offers = {o["_id"]: o for o in offers}
@@ -70,7 +81,7 @@ def plan(treks, offers, matches, live):
             change |= price
         if trek["offers"] != (doc.get("offers") or []):
             change["offers"] = trek["offers"]
-        change |= {f: trek[f] for f in ("nights", "nights_source") if trek[f] != (doc.get(f) or type(trek[f])())}
+        change |= {f: trek[f] for f in ("nights", "nights_source", "pin") if trek[f] != (doc.get(f) or type(trek[f])())}
         if change:
             updates[trek["uid"]] = change
     archive = [uid for uid in matches if uid in by_uid and by_uid[uid].get("status") != "archived"]
@@ -100,6 +111,7 @@ def main(db, expected):
     for trek in treks:
         trek["nights"], trek["nights_source"] = nights_for(trek, by_id, answers)
         trek["activity_type"] = activity_type(trek["type"])
+    set_pins(treks, load("data/pins.json"))
 
     mountains = db["mountains_data"]
     live = list(mountains.find())
