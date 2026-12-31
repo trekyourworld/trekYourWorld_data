@@ -30,7 +30,7 @@ FIELDS = ("title", "description", "location", "elevation", "duration", "distance
 # Remove an entry once it has been imported, or it will undo later edits made on the site.
 CORRECTIONS = {"nafran-valley-trek": {"elevation"}, "chandrakhani-pass-trek": {"duration"}}
 # Collections that point at a trek through mountain_id
-ACTIVITY = ("bookmarks", "reviews", "community_photos", "bookings")
+ACTIVITY = ("bookmarks", "reviews", "community_photos", "bookings", "discussions")
 
 
 def lowest_price(offers):
